@@ -353,11 +353,11 @@ export default function CarePage() {
         <div className="container-x relative">
           <div className="max-w-xl">
             <Image
-              src="/logo-care.png"
+              src="/logo-roadcare.png"
               alt="LOTS247 RoadCare"
-              width={360}
-              height={110}
-              className="-ml-3 h-14 w-auto object-contain md:h-16"
+              width={1600}
+              height={461}
+              className="-ml-1.5 h-14 w-auto object-contain md:h-16"
               priority
             />
             <h1 className="mt-6 text-4xl font-extrabold leading-[1.08] tracking-[-0.02em] text-ink-900 md:text-5xl lg:whitespace-nowrap lg:text-[56px]">
