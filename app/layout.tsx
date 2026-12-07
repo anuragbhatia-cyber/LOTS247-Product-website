@@ -3,6 +3,7 @@ import { Montserrat, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
+import { OfflineWatcher } from "@/components/offline-screen";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -34,6 +35,7 @@ export default function RootLayout({
         <SiteNav />
         {children}
         <SiteFooter />
+        <OfflineWatcher />
       </body>
     </html>
   );

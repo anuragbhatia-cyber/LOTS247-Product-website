@@ -16,8 +16,8 @@ const features: Feature[] = [
   { label: "Challan-as-a-Service", bsafe: true, vcare: true },
   {
     label: ["Online", "Lok Adalat", "Court"],
-    bsafe: ["INR 49", "INR 1000", "INR 2000"],
-    vcare: ["39", "As per Add-on B2", "—"],
+    bsafe: ["₹49", "₹1,000", "₹2,000"],
+    vcare: ["₹39", "As per Add-on B2", "—"],
   },
   { label: "RTO-as-a-Service", bsafe: "Pay Per Use", vcare: "Pay Per Use" },
   { label: "Dashboard Access", bsafe: true, vcare: true },

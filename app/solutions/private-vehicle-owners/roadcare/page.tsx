@@ -6,15 +6,15 @@ import { BookDemoButton, type PlanOption } from "@/components/book-demo-button";
 import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
-  title: "RoadCare — Vehicle Legal Assistance for Private Owners | LOTS247",
+  title: "Roadcare — Vehicle Legal Assistance for Private Owners | LOTS247",
   description:
-    "LOTS247 RoadCare is a vehicle legal assistance plan for private vehicle owners — 24×7 on-call resolution, challan-as-a-service, dashboard access, and WhatsApp incident updates for one vehicle at ₹999 for six months.",
+    "LOTS247 Roadcare is a vehicle legal assistance plan for private vehicle owners — 24×7 on-call resolution, challan-as-a-service, dashboard access, and WhatsApp incident updates for one vehicle at ₹999 for six months.",
 };
 
 const features = [
   {
     title: "Coverage for 1 Vehicle",
-    desc: "Each LOTS247 RoadCare subscription covers one vehicle, built around the needs of individual private vehicle owners.",
+    desc: "Each LOTS247 Roadcare subscription covers one vehicle, built around the needs of individual private vehicle owners.",
     icon: "truck",
   },
   {
@@ -132,21 +132,21 @@ const benefits = [
 
 const retailPlans = [
   {
-    name: "RoadCare",
+    name: "Roadcare",
     desc: "For the owner who wants a lawyer on call and challans handled before they turn into court cases.",
     price: "₹498",
     price3: null,
     popular: false,
   },
   {
-    name: "RoadCare Plus",
+    name: "Roadcare Plus",
     desc: "For the owner who wants a lawyer at the spot, not only on the phone, when something goes wrong on the road.",
     price: "₹1,498",
     price3: "₹2,998",
     popular: true,
   },
   {
-    name: "RoadCare Max",
+    name: "Roadcare Max",
     desc: "For the owner who wants the incident handled end to end, with an FIR filing service included.",
     price: "₹2,498",
     price3: "₹4,980",
@@ -231,20 +231,20 @@ const planComparison: { group: string; rows: PlanRow[] }[] = [
 
 const faqs = [
   {
-    q: "What is LOTS247 RoadCare?",
-    a: "LOTS247 RoadCare is a six-month roadside legal assistance subscription for private vehicle owners. It provides 24×7 on-call legal assistance, challan-related services, dashboard access, and incident updates via WhatsApp.",
+    q: "What is LOTS247 Roadcare?",
+    a: "LOTS247 Roadcare is a six-month roadside legal assistance subscription for private vehicle owners. It provides 24×7 on-call legal assistance, challan-related services, dashboard access, and incident updates via WhatsApp.",
   },
   {
-    q: "What is the price of LOTS247 RoadCare?",
-    a: "LOTS247 RoadCare is available at ₹999 per vehicle for six months.",
+    q: "What is the price of LOTS247 Roadcare?",
+    a: "LOTS247 Roadcare is available at ₹999 per vehicle for six months.",
   },
   {
     q: "How many vehicles are covered under the subscription?",
-    a: "Each LOTS247 RoadCare subscription covers one private vehicle.",
+    a: "Each LOTS247 Roadcare subscription covers one private vehicle.",
   },
   {
-    q: "Does LOTS247 RoadCare provide 24×7 legal assistance?",
-    a: "Yes. LOTS247 RoadCare includes 24×7 on-call legal assistance for vehicle-related roadside legal issues.",
+    q: "Does LOTS247 Roadcare provide 24×7 legal assistance?",
+    a: "Yes. LOTS247 Roadcare includes 24×7 on-call legal assistance for vehicle-related roadside legal issues.",
   },
   {
     q: "Is on-site legal assistance included in the subscription?",
@@ -252,39 +252,39 @@ const faqs = [
   },
   {
     q: "Can I get assistance with my vehicle challans?",
-    a: "Yes. LOTS247 RoadCare includes Challan-as-a-Service, with assistance available for eligible online, Lok Adalat, court, and express challan resolution options.",
+    a: "Yes. LOTS247 Roadcare includes Challan-as-a-Service, with assistance available for eligible online, Lok Adalat, court, and express challan resolution options.",
   },
   {
     q: "What are the challan resolution charges?",
     a: "The applicable service charges are: Online Challan Resolution — ₹200, Lok Adalat Resolution — ₹1,000, Court Challan Resolution — ₹2,000, and Express Challan Resolution — ₹3,000. Resolution is subject to eligibility and applicable service conditions.",
   },
   {
-    q: "Does LOTS247 RoadCare provide RTO assistance?",
+    q: "Does LOTS247 Roadcare provide RTO assistance?",
     a: "Yes. RTO-as-a-Service is available on a pay-per-use basis for applicable vehicle-related requirements.",
   },
   {
-    q: "Does LOTS247 RoadCare include dashboard access?",
-    a: "Yes. Dashboard access is included in the LOTS247 RoadCare subscription.",
+    q: "Does LOTS247 Roadcare include dashboard access?",
+    a: "Yes. Dashboard access is included in the LOTS247 Roadcare subscription.",
   },
   {
     q: "Will I receive updates about my incident?",
-    a: "Yes. LOTS247 RoadCare includes incident updates through WhatsApp.",
+    a: "Yes. LOTS247 Roadcare includes incident updates through WhatsApp.",
   },
   {
     q: "Are automated and personalized reports included?",
-    a: "No. Automated reports and personalized reports are not included in the LOTS247 RoadCare subscription.",
+    a: "No. Automated reports and personalized reports are not included in the LOTS247 Roadcare subscription.",
   },
   {
     q: "Is a Dedicated Account Manager included?",
-    a: "No. Dedicated Account Manager support is not included in the LOTS247 RoadCare plan.",
+    a: "No. Dedicated Account Manager support is not included in the LOTS247 Roadcare plan.",
   },
   {
     q: "Can I access additional services?",
     a: "Yes. On-site legal assistance, RTO services, add-on services, and value-added services are available on a pay-per-use basis.",
   },
   {
-    q: "Who should subscribe to LOTS247 RoadCare?",
-    a: "LOTS247 RoadCare is ideal for private car owners, daily commuters, families, and frequent travellers who want access to legal assistance and challan resolution support for their vehicle.",
+    q: "Who should subscribe to LOTS247 Roadcare?",
+    a: "LOTS247 Roadcare is ideal for private car owners, daily commuters, families, and frequent travellers who want access to legal assistance and challan resolution support for their vehicle.",
   },
 ];
 
@@ -431,14 +431,14 @@ export default function CarePage() {
           <div className="max-w-xl">
             <Image
               src="/logo-roadcare.png"
-              alt="LOTS247 RoadCare"
+              alt="LOTS247 Roadcare"
               width={1600}
               height={461}
               className="-ml-1.5 h-14 w-auto object-contain md:h-16"
               priority
             />
             <h1 className="mt-6 text-4xl font-extrabold tracking-[-0.02em] text-ink-900 md:text-5xl lg:whitespace-nowrap lg:text-[56px]">
-              LOTS247 <span className="text-accent">RoadCare</span>
+              LOTS247 <span className="text-accent">Roadcare</span>
             </h1>
             <p className="mt-6 max-w-[540px] text-[16px] leading-relaxed text-ink-900">
               24×7 on-call legal help, challan resolution, dashboard access and
@@ -500,7 +500,7 @@ export default function CarePage() {
           <div className="grid items-center gap-10 overflow-hidden rounded-3xl bg-[#0F172A] p-8 md:p-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-12">
             <div>
               <h2 className="text-2xl font-bold tracking-[-0.01em] text-white md:text-[34px]">
-                Why private vehicle owners need LOTS247 RoadCare
+                Why private vehicle owners need LOTS247 Roadcare
               </h2>
               <ul className="mt-8 grid gap-5 sm:grid-cols-2">
                 {problems.map((p) => (
@@ -564,7 +564,7 @@ export default function CarePage() {
       <section id="plans" className="scroll-mt-24 bg-[#EDF1F7] py-20 md:py-24">
         <div className="container-x">
           <Heading
-            title="Choose your RoadCare plan"
+            title="Choose your Roadcare plan"
             sub="Roadside legal assistance for your car or two-wheeler — three plans, one network of 80,000 lawyers across 98% of PIN codes."
           />
 
@@ -672,7 +672,7 @@ export default function CarePage() {
       {/* Why choose */}
       <section className="bg-[#0F172A] py-20 md:py-24">
         <div className="container-x">
-          <Heading title="Why choose LOTS247 RoadCare?" dark />
+          <Heading title="Why choose LOTS247 Roadcare?" dark />
           <div className="mx-auto mt-12 grid max-w-6xl gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {benefits.map((b, i) => (
               <div

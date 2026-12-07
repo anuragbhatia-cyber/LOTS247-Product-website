@@ -33,12 +33,12 @@ const solutionsGroups: { title: string; items: NavItem[] }[] = [
     items: [
       {
         href: "/solutions/private-vehicle-owners/roadcare",
-        label: "RoadCare",
+        label: "Roadcare",
         desc: "24×7 legal assistance and challan resolution for your personal vehicle.",
         plans: [
-          { href: roadcarePlans, label: "RoadCare" },
-          { href: roadcarePlans, label: "RoadCare Plus" },
-          { href: roadcarePlans, label: "RoadCare Max" },
+          { href: roadcarePlans, label: "Roadcare" },
+          { href: roadcarePlans, label: "Roadcare Plus" },
+          { href: roadcarePlans, label: "Roadcare Max" },
         ],
       },
     ],

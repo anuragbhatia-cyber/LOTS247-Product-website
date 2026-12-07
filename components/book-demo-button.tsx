@@ -20,7 +20,7 @@ type Props = {
 };
 
 const inputClass =
-  "rounded-lg border border-ink-300/60 bg-white px-3.5 py-2.5 text-[14px] text-ink-900 placeholder:text-ink-500 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30";
+  "rounded-lg border border-ink-300/60 bg-white px-3.5 py-2 text-[14px] text-ink-900 placeholder:text-ink-500 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30";
 
 function FieldLabel({
   children,
@@ -77,51 +77,53 @@ function PlanPicker({
 
   return (
     <>
-      {plans.length > 1 ? (
-        <label className="flex flex-col gap-1.5">
-          <FieldLabel>Plan</FieldLabel>
+      <div className="grid grid-cols-2 gap-3">
+        {plans.length > 1 ? (
+          <label className="flex flex-col gap-1">
+            <FieldLabel>Plan</FieldLabel>
+            <div className="relative">
+              <select
+                name="plan"
+                value={plan.name}
+                onChange={(e) => {
+                  const next = plans.find((p) => p.name === e.target.value) ?? plans[0];
+                  setPlanName(next.name);
+                  if (!next.prices.some((p) => p.term === term)) setTerm(next.prices[0].term);
+                }}
+                className={selectClass}
+              >
+                {plans.map((p) => (
+                  <option key={p.name} value={p.name}>
+                    {p.name}
+                  </option>
+                ))}
+              </select>
+              <SelectChevron />
+            </div>
+          </label>
+        ) : (
+          <input type="hidden" name="plan" value={plan.name} />
+        )}
+        <label className={`flex flex-col gap-1 ${plans.length > 1 ? "" : "col-span-2"}`}>
+          <FieldLabel>Duration</FieldLabel>
           <div className="relative">
             <select
-              name="plan"
-              value={plan.name}
-              onChange={(e) => {
-                const next = plans.find((p) => p.name === e.target.value) ?? plans[0];
-                setPlanName(next.name);
-                if (!next.prices.some((p) => p.term === term)) setTerm(next.prices[0].term);
-              }}
+              name="term"
+              value={selected.term}
+              onChange={(e) => setTerm(e.target.value)}
               className={selectClass}
             >
-              {plans.map((p) => (
-                <option key={p.name} value={p.name}>
-                  {p.name}
+              {plan.prices.map((p) => (
+                <option key={p.term} value={p.term}>
+                  {p.term}
                 </option>
               ))}
             </select>
             <SelectChevron />
           </div>
         </label>
-      ) : (
-        <input type="hidden" name="plan" value={plan.name} />
-      )}
-      <label className="flex flex-col gap-1.5">
-        <FieldLabel>Plan duration</FieldLabel>
-        <div className="relative">
-          <select
-            name="term"
-            value={selected.term}
-            onChange={(e) => setTerm(e.target.value)}
-            className={selectClass}
-          >
-            {plan.prices.map((p) => (
-              <option key={p.term} value={p.term}>
-                {p.term}
-              </option>
-            ))}
-          </select>
-          <SelectChevron />
-        </div>
-      </label>
-      <div className="flex items-center justify-between rounded-lg bg-accent-soft px-4 py-3">
+      </div>
+      <div className="flex items-center justify-between rounded-lg bg-accent-soft px-4 py-2.5">
         <span className="text-[13px] font-medium text-ink-700">
           {plan.name} · {selected.term}
         </span>
@@ -140,7 +142,7 @@ function RegisterFields({
 }) {
   return (
     <>
-      <label className="flex flex-col gap-1.5">
+      <label className="flex flex-col gap-1">
         <FieldLabel>Enter your full name</FieldLabel>
         <input
           type="text"
@@ -151,7 +153,7 @@ function RegisterFields({
           className={inputClass}
         />
       </label>
-      <label className="flex flex-col gap-1.5">
+      <label className="flex flex-col gap-1">
         <FieldLabel>Mobile Number</FieldLabel>
         <div className="flex overflow-hidden rounded-lg border border-ink-300/60 bg-white focus-within:border-accent focus-within:ring-2 focus-within:ring-accent/30">
           <span className="flex items-center border-r border-ink-300/60 px-3.5 text-[14px] text-ink-700">
@@ -167,11 +169,11 @@ function RegisterFields({
             maxLength={10}
             title="Enter a valid 10-digit mobile number"
             placeholder="Enter phone number"
-            className="min-w-0 flex-1 px-3.5 py-2.5 text-[14px] text-ink-900 placeholder:text-ink-500 focus:outline-none"
+            className="min-w-0 flex-1 px-3.5 py-2 text-[14px] text-ink-900 placeholder:text-ink-500 focus:outline-none"
           />
         </div>
       </label>
-      <label className="flex flex-col gap-1.5">
+      <label className="flex flex-col gap-1">
         <FieldLabel optional>Email</FieldLabel>
         <input
           type="email"
@@ -181,7 +183,7 @@ function RegisterFields({
           className={inputClass}
         />
       </label>
-      <label className="flex flex-col gap-1.5">
+      <label className="flex flex-col gap-1">
         <FieldLabel>Vehicle Number</FieldLabel>
         <input
           type="text"
@@ -195,6 +197,137 @@ function RegisterFields({
       </label>
       {plans?.length ? <PlanPicker plans={plans} defaultPlan={defaultPlan} /> : null}
     </>
+  );
+}
+
+const demoTypes = [
+  "Fleet Operator",
+  "Individual Vehicle Owner",
+  "Insurance Company",
+  "OEM",
+  "Roadside Assistance Provider",
+  "Dealership",
+  "Other",
+];
+
+const demoIndustries = [
+  "Transportation",
+  "Logistics",
+  "Insurance",
+  "Automotive",
+  "Ride-hailing & Mobility",
+  "E-commerce & Delivery",
+  "Other",
+];
+
+const fleetSizes = ["1 – 10", "11 – 50", "51 – 200", "201 – 1000", "1000+"];
+
+function DemoSelect({
+  label,
+  name,
+  options,
+  defaultValue,
+  placeholder,
+}: {
+  label: string;
+  name: string;
+  options: string[];
+  defaultValue?: string;
+  placeholder?: string;
+}) {
+  return (
+    <label className="flex flex-col gap-1 sm:col-span-2">
+      <span className="text-[13px] font-medium text-ink-700">{label}</span>
+      <div className="relative">
+        <select
+          name={name}
+          required
+          defaultValue={defaultValue ?? ""}
+          className={`${inputClass} w-full appearance-none pr-10 invalid:text-ink-500`}
+        >
+          {placeholder ? (
+            <option value="" disabled>
+              {placeholder}
+            </option>
+          ) : null}
+          {options.map((o) => (
+            <option key={o} value={o} className="text-ink-900">
+              {o}
+            </option>
+          ))}
+        </select>
+        <SelectChevron />
+      </div>
+    </label>
+  );
+}
+
+function DemoFields() {
+  return (
+    <div className="grid gap-x-4 gap-y-2.5 sm:grid-cols-2">
+      <label className="flex flex-col gap-1">
+        <span className="text-[13px] font-medium text-ink-700">Company name</span>
+        <input
+          type="text"
+          name="company"
+          required
+          autoComplete="organization"
+          placeholder="e.g. Acme Logistics"
+          className={inputClass}
+        />
+      </label>
+      <label className="flex flex-col gap-1">
+        <span className="text-[13px] font-medium text-ink-700">Full name</span>
+        <input
+          type="text"
+          name="name"
+          required
+          autoComplete="name"
+          placeholder="e.g. Rahul Sharma"
+          className={inputClass}
+        />
+      </label>
+      <label className="flex flex-col gap-1">
+        <span className="text-[13px] font-medium text-ink-700">Phone number</span>
+        <input
+          type="tel"
+          name="mobile"
+          required
+          inputMode="numeric"
+          autoComplete="tel-national"
+          pattern="[6-9][0-9]{9}"
+          maxLength={10}
+          title="Enter a valid 10-digit mobile number"
+          placeholder="9876543210"
+          className={inputClass}
+        />
+      </label>
+      <label className="flex flex-col gap-1">
+        <span className="text-[13px] font-medium text-ink-700">
+          Email <span className="font-normal text-ink-500">(optional)</span>
+        </span>
+        <input
+          type="email"
+          name="email"
+          autoComplete="email"
+          placeholder="you@company.com"
+          className={inputClass}
+        />
+      </label>
+      <DemoSelect label="Type" name="type" options={demoTypes} defaultValue="Fleet Operator" />
+      <DemoSelect
+        label="Industry"
+        name="industry"
+        options={demoIndustries}
+        defaultValue="Transportation"
+      />
+      <DemoSelect
+        label="Fleet size"
+        name="fleet_size"
+        options={fleetSizes}
+        placeholder="Select fleet size"
+      />
+    </div>
   );
 }
 
@@ -331,7 +464,7 @@ export function BookDemoButton({
   className,
   children,
   variant = "demo",
-  product = "RoadCare",
+  product = "Roadcare",
   plans,
   defaultPlan,
 }: Props) {
@@ -390,7 +523,7 @@ export function BookDemoButton({
             onClick={close}
             className="absolute inset-0 h-full w-full bg-ink-900/60 backdrop-blur-sm"
           />
-          <div className="relative w-full max-w-md rounded-2xl border border-ink-300/60 bg-white p-6 shadow-card md:p-8">
+          <div className={`relative w-full ${isRegister ? "max-w-md" : "max-w-xl"} rounded-2xl border border-ink-300/60 bg-white p-6 shadow-card md:p-7`}>
             <button
               type="button"
               onClick={close}
@@ -479,6 +612,12 @@ export function BookDemoButton({
                   >
                     {isRegister ? `Subscribe to ${product}` : "Book a demo"}
                   </h3>
+                  {isRegister ? null : (
+                    <p className="mt-1.5 text-[14px] text-ink-700">
+                      Share a few details and our team will schedule a walkthrough of
+                      LOTS247 for your fleet.
+                    </p>
+                  )}
                   <form
                     action="/api/book-demo"
                     method="post"
@@ -492,71 +631,12 @@ export function BookDemoButton({
                         setSubmitted(true);
                       }
                     }}
-                    className="mt-5 flex flex-col gap-3"
+                    className={`mt-4 flex flex-col ${isRegister ? "gap-2.5" : "gap-3"}`}
                   >
                     {isRegister ? (
                       <RegisterFields plans={plans} defaultPlan={defaultPlan} />
                     ) : (
-                      <>
-                        <label className="flex flex-col gap-1.5">
-                          <span className="text-[13px] font-medium text-ink-700">
-                            Full name
-                          </span>
-                          <input
-                            type="text"
-                            name="name"
-                            required
-                            placeholder="e.g. Rahul Sharma"
-                            className="rounded-lg border border-ink-300/60 bg-white px-3.5 py-2.5 text-[14px] text-ink-900 placeholder:text-ink-500 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30"
-                          />
-                        </label>
-                        <label className="flex flex-col gap-1.5">
-                          <span className="text-[13px] font-medium text-ink-700">
-                            Email
-                          </span>
-                          <input
-                            type="email"
-                            name="email"
-                            required
-                            placeholder="you@company.com"
-                            className="rounded-lg border border-ink-300/60 bg-white px-3.5 py-2.5 text-[14px] text-ink-900 placeholder:text-ink-500 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30"
-                          />
-                        </label>
-                        <label className="flex flex-col gap-1.5">
-                          <span className="text-[13px] font-medium text-ink-700">
-                            Fleet size
-                          </span>
-                          <select
-                            name="fleet_size"
-                            defaultValue=""
-                            required
-                            className="appearance-none rounded-lg border border-ink-300/60 bg-white bg-[right_0.75rem_center] bg-no-repeat px-3.5 py-2.5 pr-9 text-[14px] text-ink-500 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30"
-                            style={{
-                              backgroundImage:
-                                "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20' fill='none'><path d='M5 8l5 5 5-5' stroke='rgb(100 116 139 / 0.8)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>\")",
-                            }}
-                          >
-                            <option value="" disabled>
-                              Select fleet size
-                            </option>
-                            <option className="text-ink-900" value="1-10">
-                              1 – 10
-                            </option>
-                            <option className="text-ink-900" value="11-50">
-                              11 – 50
-                            </option>
-                            <option className="text-ink-900" value="51-200">
-                              51 – 200
-                            </option>
-                            <option className="text-ink-900" value="201-1000">
-                              201 – 1000
-                            </option>
-                            <option className="text-ink-900" value="1000+">
-                              1000+
-                            </option>
-                          </select>
-                        </label>
-                      </>
+                      <DemoFields />
                     )}
                     <button type="submit" className="btn-primary mt-2 w-full">
                       {isRegister ? "Get Subscription" : "Request demo"}

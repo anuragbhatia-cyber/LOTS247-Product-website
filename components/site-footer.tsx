@@ -40,15 +40,30 @@ const socials = [
   },
 ];
 
-const cols = [
+type FooterLink = { l: string; h: string };
+
+const cols: { title: string; links?: FooterLink[]; groups?: { title: string; links: FooterLink[] }[] }[] = [
   {
     title: "Solutions",
-    links: [
-      { l: "RoadCare", h: "/solutions/private-vehicle-owners/roadcare" },
-      { l: "Sarathi", h: "https://lots247.in/" },
-      { l: "Sahayak", h: "/solutions/commercial-vehicle-owners/sahayak" },
-      { l: "BSafe", h: "/solutions/enterprise/bsafe" },
-      { l: "VCare", h: "/solutions/enterprise/vcare" },
+    groups: [
+      {
+        title: "For Private Vehicles",
+        links: [{ l: "Roadcare", h: "/solutions/private-vehicle-owners/roadcare" }],
+      },
+      {
+        title: "For Commercial Vehicles",
+        links: [
+          { l: "Sarathi", h: "https://lots247.in/" },
+          { l: "Sahayak", h: "/solutions/commercial-vehicle-owners/sahayak" },
+        ],
+      },
+      {
+        title: "For Large Enterprise",
+        links: [
+          { l: "BSafe", h: "/solutions/enterprise/bsafe" },
+          { l: "VCare", h: "/solutions/enterprise/vcare" },
+        ],
+      },
     ],
   },
   {
@@ -78,24 +93,33 @@ export function SiteFooter() {
               assistance, compliance automation, and fleet-scale legal
               operations.
             </p>
+            <address className="mt-6 not-italic text-[11px] leading-relaxed text-white/40">
+              <span className="block text-white/50">Sproutech Solutions Private Limited</span>
+              <span className="mt-1 block">
+                India Accelerator Coworking, Lower Ground Floor, LG-007-02, MGF
+                Metropolis Mall, MG Road, Gurugram, Haryana, 122002
+              </span>
+            </address>
           </div>
           {cols.map((col) => (
             <div key={col.title}>
               <div className="text-sm font-semibold text-white">
                 {col.title}
               </div>
-              <ul className="mt-4 space-y-3">
-                {col.links.map((l) => (
-                  <li key={l.l}>
-                    <Link
-                      href={l.h}
-                      className="text-sm text-white/70 transition-colors hover:text-white"
-                    >
-                      {l.l}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+              {col.groups ? (
+                <div className="mt-3 space-y-3.5">
+                  {col.groups.map((g) => (
+                    <div key={g.title}>
+                      <div className="text-[11px] font-semibold uppercase tracking-wider text-white/45">
+                        {g.title}
+                      </div>
+                      <FooterLinks links={g.links} className="mt-1.5 space-y-1.5" />
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <FooterLinks links={col.links ?? []} className="mt-4 space-y-3" />
+              )}
             </div>
           ))}
         </div>
@@ -120,5 +144,30 @@ export function SiteFooter() {
         </div>
       </div>
     </footer>
+  );
+}
+
+function FooterLinks({ links, className }: { links: FooterLink[]; className: string }) {
+  return (
+    <ul className={className}>
+      {links.map((l) => (
+        <li key={l.l}>
+          {l.h.startsWith("http") ? (
+            <a
+              href={l.h}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-white/70 transition-colors hover:text-white"
+            >
+              {l.l}
+            </a>
+          ) : (
+            <Link href={l.h} className="text-sm text-white/70 transition-colors hover:text-white">
+              {l.l}
+            </Link>
+          )}
+        </li>
+      ))}
+    </ul>
   );
 }
