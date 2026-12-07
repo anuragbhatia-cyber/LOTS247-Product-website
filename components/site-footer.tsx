@@ -48,7 +48,7 @@ const cols: { title: string; links?: FooterLink[]; groups?: { title: string; lin
     groups: [
       {
         title: "For Private Vehicles",
-        links: [{ l: "RoadCare", h: "/solutions/private-vehicle-owners/roadcare" }],
+        links: [{ l: "Roadcare", h: "/solutions/private-vehicle-owners/roadcare" }],
       },
       {
         title: "For Commercial Vehicles",
