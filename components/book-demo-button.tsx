@@ -3,10 +3,20 @@
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
+export type PlanOption = {
+  name: string;
+  prices: { term: string; price: string }[];
+};
+
 type Props = {
   className?: string;
   children?: React.ReactNode;
   variant?: "demo" | "register";
+  product?: string;
+  /** Plans the subscriber can pick from; shows plan + duration pickers with the price. */
+  plans?: PlanOption[];
+  /** Plan preselected when the form opens (e.g. from a plan card). */
+  defaultPlan?: string;
 };
 
 const inputClass =
@@ -31,7 +41,103 @@ function FieldLabel({
   );
 }
 
-function RegisterFields() {
+function SelectChevron() {
+  return (
+    <svg
+      viewBox="0 0 20 20"
+      fill="none"
+      aria-hidden="true"
+      className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-500"
+    >
+      <path
+        d="M5 8l5 5 5-5"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function PlanPicker({
+  plans,
+  defaultPlan,
+}: {
+  plans: PlanOption[];
+  defaultPlan?: string;
+}) {
+  const [planName, setPlanName] = useState(
+    plans.find((p) => p.name === defaultPlan)?.name ?? plans[0].name
+  );
+  const plan = plans.find((p) => p.name === planName) ?? plans[0];
+  const [term, setTerm] = useState(plan.prices[0].term);
+  const selected = plan.prices.find((p) => p.term === term) ?? plan.prices[0];
+  const selectClass = `${inputClass} w-full appearance-none pr-10`;
+
+  return (
+    <>
+      {plans.length > 1 ? (
+        <label className="flex flex-col gap-1.5">
+          <FieldLabel>Plan</FieldLabel>
+          <div className="relative">
+            <select
+              name="plan"
+              value={plan.name}
+              onChange={(e) => {
+                const next = plans.find((p) => p.name === e.target.value) ?? plans[0];
+                setPlanName(next.name);
+                if (!next.prices.some((p) => p.term === term)) setTerm(next.prices[0].term);
+              }}
+              className={selectClass}
+            >
+              {plans.map((p) => (
+                <option key={p.name} value={p.name}>
+                  {p.name}
+                </option>
+              ))}
+            </select>
+            <SelectChevron />
+          </div>
+        </label>
+      ) : (
+        <input type="hidden" name="plan" value={plan.name} />
+      )}
+      <label className="flex flex-col gap-1.5">
+        <FieldLabel>Plan duration</FieldLabel>
+        <div className="relative">
+          <select
+            name="term"
+            value={selected.term}
+            onChange={(e) => setTerm(e.target.value)}
+            className={selectClass}
+          >
+            {plan.prices.map((p) => (
+              <option key={p.term} value={p.term}>
+                {p.term}
+              </option>
+            ))}
+          </select>
+          <SelectChevron />
+        </div>
+      </label>
+      <div className="flex items-center justify-between rounded-lg bg-accent-soft px-4 py-3">
+        <span className="text-[13px] font-medium text-ink-700">
+          {plan.name} · {selected.term}
+        </span>
+        <span className="text-[18px] font-bold text-ink-900">{selected.price}</span>
+      </div>
+    </>
+  );
+}
+
+function RegisterFields({
+  plans,
+  defaultPlan,
+}: {
+  plans?: PlanOption[];
+  defaultPlan?: string;
+}) {
   return (
     <>
       <label className="flex flex-col gap-1.5">
@@ -87,6 +193,7 @@ function RegisterFields() {
           className={`${inputClass} uppercase placeholder:normal-case`}
         />
       </label>
+      {plans?.length ? <PlanPicker plans={plans} defaultPlan={defaultPlan} /> : null}
     </>
   );
 }
@@ -220,7 +327,14 @@ function OtpStep({
   );
 }
 
-export function BookDemoButton({ className, children, variant = "demo" }: Props) {
+export function BookDemoButton({
+  className,
+  children,
+  variant = "demo",
+  product = "RoadCare",
+  plans,
+  defaultPlan,
+}: Props) {
   const isRegister = variant === "register";
   const [open, setOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -321,7 +435,7 @@ export function BookDemoButton({ className, children, variant = "demo" }: Props)
                   className="mt-5 text-xl font-bold text-ink-900"
                 >
                   {isRegister
-                    ? "Thank you for subscribing to LOTS247 RoadCare"
+                    ? `Thank you for subscribing to LOTS247 ${product}`
                     : "Our team will get in touch with you"}
                 </h3>
                 {isRegister ? (
@@ -363,7 +477,7 @@ export function BookDemoButton({ className, children, variant = "demo" }: Props)
                     id={otpMobile === null ? titleId : undefined}
                     className="text-xl font-bold text-ink-900"
                   >
-                    {isRegister ? "Subscribe to RoadCare" : "Book a demo"}
+                    {isRegister ? `Subscribe to ${product}` : "Book a demo"}
                   </h3>
                   <form
                     action="/api/book-demo"
@@ -381,7 +495,7 @@ export function BookDemoButton({ className, children, variant = "demo" }: Props)
                     className="mt-5 flex flex-col gap-3"
                   >
                     {isRegister ? (
-                      <RegisterFields />
+                      <RegisterFields plans={plans} defaultPlan={defaultPlan} />
                     ) : (
                       <>
                         <label className="flex flex-col gap-1.5">

@@ -7,7 +7,7 @@ export function FinalCta() {
       <div className="container-x">
         <div className="grid overflow-hidden rounded-3xl bg-brand text-white md:grid-cols-[1.6fr_1fr]">
           <div className="px-8 py-16 md:px-14 md:py-20">
-            <h2 className="text-3xl font-bold leading-[1.2] text-white md:text-4xl">
+            <h2 className="text-3xl font-bold text-white md:text-4xl">
               Let&rsquo;s put a lawyer within reach of every vehicle you run
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-white/80">

@@ -7,9 +7,9 @@ import { Faq } from "@/components/sections/faq";
 import { IndustryIcon, type IndustryIconName } from "@/components/industry-icon";
 
 export const metadata: Metadata = {
-  title: "Vehicle Challan Check API — LOTS247",
+  title: "Vehicle challan check API — LOTS247",
   description:
-    "Retrieve and verify traffic challan information associated with a vehicle through the LOTS247 Vehicle Challan Check API. Structured challan data for fleet, logistics, leasing, insurance, mobility and automotive platforms.",
+    "Retrieve and verify traffic challan information associated with a vehicle through the LOTS247 vehicle challan check API. Structured challan data for fleet, logistics, leasing, insurance, mobility and automotive platforms.",
 };
 
 const outputFields = [
@@ -86,11 +86,11 @@ const industries: { title: string; desc: string; icon: IndustryIconName }[] = [
 
 const faqs = [
   {
-    q: "What is the Vehicle Challan Check API?",
-    a: "The LOTS247 Vehicle Challan Check API enables businesses to retrieve available traffic challan information associated with a vehicle using its registration number. It helps automate challan tracking and reduces dependency on manual checks.",
+    q: "What is the vehicle challan check API?",
+    a: "The LOTS247 vehicle challan check API enables businesses to retrieve available traffic challan information associated with a vehicle using its registration number. It helps automate challan tracking and reduces dependency on manual checks.",
   },
   {
-    q: "How does the Vehicle Challan Check API work?",
+    q: "How does the vehicle challan check API work?",
     a: "Simply provide the vehicle registration number through the API request. The API processes the request and returns the available challan information associated with the vehicle in a structured response.",
   },
   {
@@ -102,7 +102,7 @@ const faqs = [
     a: "The primary input required is the vehicle registration number. Once submitted, the API processes the request and retrieves the available challan information associated with the vehicle.",
   },
   {
-    q: "Which industries can use the Vehicle Challan Check API?",
+    q: "Which industries can use the vehicle challan check API?",
     a: "The API can be used by fleet management companies, logistics providers, vehicle leasing and rental companies, insurance companies, mobility platforms, automotive marketplaces, and enterprises managing multiple vehicles.",
   },
   {
@@ -111,7 +111,7 @@ const faqs = [
   },
   {
     q: "Can the API be integrated into an existing platform?",
-    a: "Yes. The LOTS247 Vehicle Challan Check API is designed for seamless integration into websites, applications, dashboards, fleet management systems, and other business workflows.",
+    a: "Yes. The LOTS247 vehicle challan check API is designed for seamless integration into websites, applications, dashboards, fleet management systems, and other business workflows.",
   },
   {
     q: "Can this API help reduce manual challan checks?",
@@ -122,7 +122,7 @@ const faqs = [
     a: "Yes. The API can support businesses managing multiple vehicles by enabling challan verification and monitoring as part of their fleet or vehicle management workflows.",
   },
   {
-    q: "How can I integrate the LOTS247 Vehicle Challan Check API into my business?",
+    q: "How can I integrate the LOTS247 vehicle challan check API into my business?",
     a: "You can connect with the LOTS247 team to understand the API capabilities, integration process, and the solution best suited for your business requirements.",
   },
 ];
@@ -155,7 +155,7 @@ export default function VehicleChallanCheckApiPage() {
         <div className="container-x relative">
           <div className="mx-auto max-w-5xl text-center">
             <h1 className="h1 text-white xl:whitespace-nowrap">
-              Vehicle Challan Check API
+              Vehicle challan check API
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-[1.6] text-white/80">
               Simplify challan tracking and monitoring with structured challan
@@ -176,10 +176,10 @@ export default function VehicleChallanCheckApiPage() {
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
               <h2 className="h2 text-ink-900">
-                Simplify Vehicle Challan Tracking with LOTS247
+                Simplify vehicle challan tracking with LOTS247
               </h2>
               <p className="mt-5 text-lg leading-[1.6] text-ink-700">
-                The LOTS247 Vehicle Challan Check API enables businesses to
+                The LOTS247 vehicle challan check API enables businesses to
                 retrieve available traffic challan information using a vehicle
                 registration number.
               </p>
@@ -207,7 +207,7 @@ export default function VehicleChallanCheckApiPage() {
       <section className="section bg-surface-alt">
         <div className="container-x">
           <SectionHeader
-            title="Simple, Fast & Seamless Challan Verification"
+            title="Simple, fast & seamless challan verification"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {steps.map((s, idx) => (
@@ -251,7 +251,7 @@ export default function VehicleChallanCheckApiPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
-              <h2 className="h2 mt-4 text-ink-900">API Input</h2>
+              <h2 className="h2 mt-4 text-ink-900">API input</h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-700">
                 A single input is all the API needs to return available challan
                 information for a vehicle.
@@ -285,7 +285,7 @@ export default function VehicleChallanCheckApiPage() {
 
             <div>
               <h2 className="h2 mt-4 text-ink-900">
-                Information Available Through the API
+                Information available through the API
               </h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-700">
                 Depending on data availability, the API can provide traffic
@@ -310,7 +310,7 @@ export default function VehicleChallanCheckApiPage() {
       <section className="section bg-[#EDF1F7]">
         <div className="container-x">
           <SectionHeader
-            title="Why Use LOTS247 Vehicle Challan Check API?"
+            title="Why use the LOTS247 vehicle challan check API?"
           />
           <div className="mt-14 flex flex-wrap justify-center gap-6">
             {benefits.map((b) => (
@@ -333,7 +333,7 @@ export default function VehicleChallanCheckApiPage() {
       <section className="section bg-white">
         <div className="container-x">
           <SectionHeader
-            title="Built for Multiple Industries"
+            title="Built for multiple industries"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {industries.map((i) => (

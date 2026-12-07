@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { FinalCta } from "@/components/sections/final-cta";
 import { HowItWorks } from "@/components/sections/how-it-works";
-import { BookDemoButton } from "@/components/book-demo-button";
+import { BookDemoButton, type PlanOption } from "@/components/book-demo-button";
 import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
@@ -130,19 +130,102 @@ const benefits = [
   },
 ];
 
-const summary: (string | { label: string; items: string[] })[] = [
-  "Coverage for 1 Vehicle",
-  "Six-Month Validity",
-  "24×7 On-Call Resolution",
-  "On-Site Legal Resolution",
-  "RTO Services",
-  "Dashboard Access",
-  "WhatsApp Incident Updates",
-  "Add-On Services on Pay Per Use",
-  "Value-Added Services on Pay Per Use",
+const retailPlans = [
   {
-    label: "Challan Resolution",
-    items: ["Online Challans", "Court Challans", "Express Challans"],
+    name: "RoadCare",
+    desc: "For the owner who wants a lawyer on call and challans handled before they turn into court cases.",
+    price: "₹498",
+    price3: null,
+    popular: false,
+  },
+  {
+    name: "RoadCare Plus",
+    desc: "For the owner who wants a lawyer at the spot, not only on the phone, when something goes wrong on the road.",
+    price: "₹1,498",
+    price3: "₹2,998",
+    popular: true,
+  },
+  {
+    name: "RoadCare Max",
+    desc: "For the owner who wants the incident handled end to end, with an FIR filing service included.",
+    price: "₹2,498",
+    price3: "₹4,980",
+    popular: false,
+  },
+];
+
+const planOptions: PlanOption[] = retailPlans.map((p) => ({
+  name: p.name,
+  prices: [
+    { term: "1 year", price: p.price },
+    ...(p.price3 ? [{ term: "3 years", price: p.price3 }] : []),
+  ],
+}));
+
+type PlanRow = { label: string; values: [string, string, string]; subs?: [string?, string?, string?] };
+
+const planComparison: { group: string; rows: PlanRow[] }[] = [
+  {
+    group: "Legal Assistance",
+    rows: [
+      {
+        label: "On-Call Support",
+        values: ["Unlimited", "Unlimited", "Unlimited"],
+      },
+      {
+        label: "On-the-Spot Lawyer Consultation",
+        values: ["Member rate", "1 visit a year", "2 visits a year"],
+      },
+      {
+        label: "On-the-Spot Legal Works",
+        values: ["Member rate card", "Member rate card", "1 FIR filing service a year included"],
+        subs: [undefined, undefined, "Fixed scope; other work at member rates"],
+      },
+    ],
+  },
+  {
+    group: "Traffic Challan Assistance",
+    rows: [
+      { label: "View Challans", values: ["Unlimited", "Unlimited", "Unlimited"] },
+      {
+        label: "Real-Time Challan Alerts",
+        values: ["Included", "Included", "Included"],
+      },
+      {
+        label: "Resolve Online Challans",
+        values: ["2 a year", "4 a year", "6 a year"],
+      },
+      {
+        label: "Resolve Court / Lok Adalat Challans",
+        values: ["—", "1 a year", "2 a year"],
+      },
+    ],
+  },
+  {
+    group: "PUC & Insurance Notification",
+    rows: [
+      { label: "PUC Renewal Notification", values: ["Included", "Included", "Included"] },
+      { label: "Insurance Renewal Notification", values: ["Included", "Included", "Included"] },
+    ],
+  },
+  {
+    group: "Document & RTO Assistance",
+    rows: [
+      {
+        label: "RTO Assistance",
+        values: ["Guidance and arrangement", "Priority arrangement", "Priority arrangement, doorstep paperwork"],
+      },
+    ],
+  },
+  {
+    group: "Plan Terms",
+    rows: [
+      { label: "Term Options", values: ["1 year", "1 year or 3 years", "1 year or 3 years"] },
+      {
+        label: "Waiting Period for On-the-Spot",
+        values: ["7 days", "7 days", "7 days; 30 days for FIR service"],
+      },
+    ],
   },
 ];
 
@@ -218,12 +301,6 @@ const networkStats = [
   { value: "24×7", label: "Support" },
 ];
 
-const planHighlights = [
-  { label: "Complete Vehicle Coverage", icon: "shield" },
-  { label: "Fast Resolution", icon: "bolt" },
-  { label: "Expert Support", icon: "headset" },
-];
-
 const benefitIcons = ["user", "phone", "doc", "rupee", "chat", "shield"];
 
 function Icon({ name, className = "h-6 w-6" }: { name: string; className?: string }) {
@@ -294,10 +371,10 @@ function Heading({
   return (
     <div className="mx-auto max-w-3xl text-center">
       <h2
-        className={`text-2xl font-bold tracking-[-0.01em] md:text-[34px] md:leading-[1.2] ${
-          dark ? "text-white" : "text-ink-900"
-        }`}
-      >
+ className={`h2 ${
+ dark ? "text-white": "text-ink-900"
+ }`}
+ >
         {title}
       </h2>
       {sub ? (
@@ -313,7 +390,7 @@ export default function CarePage() {
   return (
     <main className="bg-white">
       {/* Hero */}
-      <section className="relative overflow-hidden bg-[linear-gradient(180deg,#DCEBFA_0%,#EEF5FC_60%,#FFFFFF_100%)] pt-10 pb-16 md:pt-12 lg:min-h-[520px] lg:pb-16">
+      <section className="relative overflow-hidden bg-[linear-gradient(180deg,#DCEBFA_0%,#EEF5FC_60%,#FFFFFF_100%)] pt-10 pb-16 md:pt-12 lg:flex lg:min-h-[520px] lg:items-center lg:py-16">
         <div className="absolute inset-y-0 right-0 hidden w-[56%] lg:block">
           <div
             className="absolute inset-0"
@@ -350,7 +427,7 @@ export default function CarePage() {
           ))}
         </div>
 
-        <div className="container-x relative">
+        <div className="container-x relative lg:w-full">
           <div className="max-w-xl">
             <Image
               src="/logo-roadcare.png"
@@ -360,33 +437,18 @@ export default function CarePage() {
               className="-ml-1.5 h-14 w-auto object-contain md:h-16"
               priority
             />
-            <h1 className="mt-6 text-4xl font-extrabold leading-[1.08] tracking-[-0.02em] text-ink-900 md:text-5xl lg:whitespace-nowrap lg:text-[56px]">
+            <h1 className="mt-6 text-4xl font-extrabold tracking-[-0.02em] text-ink-900 md:text-5xl lg:whitespace-nowrap lg:text-[56px]">
               LOTS247 <span className="text-accent">RoadCare</span>
             </h1>
             <p className="mt-6 max-w-[540px] text-[16px] leading-relaxed text-ink-900">
               24×7 on-call legal help, challan resolution, dashboard access and
-              WhatsApp updates for your vehicle — ₹999 for six months.
+              WhatsApp updates for your car or two-wheeler.
             </p>
             <div className="mt-8">
-              <BookDemoButton variant="register" className="btn-primary min-w-[240px] rounded-full px-12 shadow-[0_8px_20px_-6px_rgba(44,183,125,0.55)]">
+              <BookDemoButton variant="register" plans={planOptions} className="btn-primary min-w-[240px] rounded-full px-12 shadow-[0_8px_20px_-6px_rgba(44,183,125,0.55)]">
                 Get Subscription
                 <Arrow />
               </BookDemoButton>
-            </div>
-            <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3 text-[14px] font-semibold text-ink-900">
-              <span className="inline-flex items-center gap-2">
-                <span className="text-accent">
-                  <Icon name="shield" className="h-5 w-5" />
-                </span>
-                Coverage for 1 Vehicle
-              </span>
-              <span aria-hidden="true" className="hidden h-4 w-px bg-ink-300 sm:block" />
-              <span className="inline-flex items-center gap-2">
-                <span className="text-secondary">
-                  <Icon name="clock" className="h-5 w-5" />
-                </span>
-                ₹999 per Vehicle / 6 Months
-              </span>
             </div>
           </div>
 
@@ -405,15 +467,19 @@ export default function CarePage() {
       {/* Network stats */}
       <section className="pt-16 pb-4 md:pt-20">
         <div className="container-x">
-          <h2 className="text-center text-2xl font-bold normal-case tracking-[-0.01em] text-ink-900 md:text-[34px] md:leading-[1.2]">
+          <h2 className="h2 text-center text-ink-900">
             LOTS247 ka trusted legal support network
           </h2>
-          <div className="mx-auto mt-12 grid max-w-5xl gap-y-10 sm:grid-cols-3">
+          <div className="mx-auto mt-12 grid max-w-5xl grid-cols-2 gap-y-10 sm:grid-cols-3">
             {networkStats.map((stat, i) => (
               <div
                 key={stat.label}
                 className={`px-6 text-center lg:px-10 ${
-                  i > 0 ? "sm:border-l sm:border-ink-300/70" : ""
+                  i === 0
+                    ? "order-last col-span-2 sm:order-none sm:col-span-1"
+                    : i === 1
+                      ? "sm:border-l sm:border-ink-300/70"
+                      : "border-l border-ink-300/70"
                 }`}
               >
                 <div className="text-4xl font-bold tracking-[-0.02em] text-accent md:text-5xl">
@@ -433,8 +499,8 @@ export default function CarePage() {
         <div className="container-x">
           <div className="grid items-center gap-10 overflow-hidden rounded-3xl bg-[#0F172A] p-8 md:p-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-12">
             <div>
-              <h2 className="text-2xl font-bold leading-[1.2] tracking-[-0.01em] text-white md:text-[34px]">
-                Why Private Vehicle Owners Need LOTS247 RoadCare
+              <h2 className="text-2xl font-bold tracking-[-0.01em] text-white md:text-[34px]">
+                Why private vehicle owners need LOTS247 RoadCare
               </h2>
               <ul className="mt-8 grid gap-5 sm:grid-cols-2">
                 {problems.map((p) => (
@@ -450,8 +516,8 @@ export default function CarePage() {
                 ))}
               </ul>
               <div className="mt-8">
-                <BookDemoButton variant="register" className="btn-primary rounded-full px-7">
-                  Register Now
+                <BookDemoButton variant="register" plans={planOptions} className="btn-primary rounded-full px-7">
+                  Get Subscription
                   <Arrow />
                 </BookDemoButton>
               </div>
@@ -469,12 +535,12 @@ export default function CarePage() {
         </div>
       </section>
 
-      <HowItWorks ctaLabel="Register Now" ctaVariant="register" />
+      <HowItWorks ctaLabel="Register Now" ctaVariant="register" plans={planOptions} />
 
       {/* Features */}
       <section className="bg-[#EDF1F7] py-20 md:py-24">
         <div className="container-x">
-          <Heading title="Everything You Need for Vehicle Legal Assistance" />
+          <Heading title="Everything you need for vehicle legal assistance" />
           <div className="mx-auto mt-12 grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {features.map((f) => (
               <div
@@ -494,99 +560,119 @@ export default function CarePage() {
         </div>
       </section>
 
-      {/* Plan + pricing */}
-      <section className="py-16">
+      {/* Retail plans */}
+      <section id="plans" className="scroll-mt-24 bg-[#EDF1F7] py-20 md:py-24">
         <div className="container-x">
-          <Heading title="LOTS247 RoadCare Plan" />
-          <div className="mx-auto mt-14 grid max-w-6xl items-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
-            <div className="relative flex flex-col rounded-3xl border border-accent/40 bg-[linear-gradient(160deg,#FFFFFF_0%,#F1FAF5_55%,#E6F6EE_100%)] p-6 shadow-[0_24px_50px_-24px_rgba(44,183,125,0.45)] md:p-7">
-              <span className="absolute -top-3.5 left-6 rounded-full bg-accent px-4 py-1.5 text-xs font-bold text-white shadow-[0_6px_14px_-4px_rgba(44,183,125,0.6)] md:left-7">
-                Six-Month Plan
-              </span>
+          <Heading
+            title="Choose your RoadCare plan"
+            sub="Roadside legal assistance for your car or two-wheeler — three plans, one network of 80,000 lawyers across 98% of PIN codes."
+          />
 
-              <div className="relative grid grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] items-center gap-2 pt-3">
-                <div>
-                  <div className="text-lg font-bold text-ink-900">LOTS247 RoadCare</div>
-                  <div className="mt-3 text-5xl font-extrabold tracking-[-0.02em] text-ink-900">
-                    ₹999
-                  </div>
-                  <p className="mt-2 text-base font-bold text-ink-700">per Vehicle / 6 Months</p>
+          <div className="mx-auto mt-14 grid max-w-6xl gap-6 md:grid-cols-3">
+            {retailPlans.map((p) => (
+              <div
+                key={p.name}
+                className={`relative flex flex-col rounded-3xl border bg-white p-6 md:p-7 ${
+                  p.popular ? "border-secondary/60" : "border-ink-300/60"
+                }`}
+              >
+                {p.popular ? (
+                  <span className="absolute -top-4 left-6 rounded-full bg-secondary px-5 py-2 text-[14px] font-bold text-white md:left-7">
+                    Most Chosen
+                  </span>
+                ) : null}
+                <div className="pt-2 text-lg font-bold text-ink-900">{p.name}</div>
+                <div className="mt-3 flex items-baseline gap-1.5">
+                  <span className="text-5xl font-extrabold tracking-[-0.02em] text-ink-900">
+                    {p.price}
+                  </span>
+                  <span className="text-base font-bold text-ink-700">/ year</span>
                 </div>
-                <div className="relative aspect-[3/2] w-full">
-                  <Image
-                    src="/care-plan-suv-orange-shield-v2.png"
-                    alt="White SUV protected by an orange shield with a check mark"
-                    fill
-                    sizes="(min-width: 1024px) 260px, 50vw"
-                    className="object-contain"
-                  />
-                </div>
+                <p className="mt-2 h-6 text-[14px] font-semibold text-accent-dark">
+                  {p.price3 ? `${p.price3} for 3 years` : ""}
+                </p>
+                <p className="mt-3 flex-1 text-[15px] leading-relaxed text-ink-700">{p.desc}</p>
+                <BookDemoButton
+                  variant="register"
+                  product={p.name}
+                  plans={planOptions}
+                  defaultPlan={p.name}
+                  className={`mt-6 w-full ${
+                    p.popular
+                      ? "btn bg-secondary text-white hover:bg-secondary-dark"
+                      : "btn-primary"
+                  }`}
+                >
+                  Get {p.name}
+                  <Arrow />
+                </BookDemoButton>
               </div>
-
-              <div className="mt-6 grid grid-cols-3 divide-x divide-ink-300/60 rounded-2xl bg-white/80 py-4 shadow-card">
-                {planHighlights.map((h) => (
-                  <div key={h.label} className="flex flex-col items-center gap-2 px-2 text-center">
-                    <span className="text-accent">
-                      <Icon name={h.icon} className="h-6 w-6" />
-                    </span>
-                    <span className="text-[13px] font-semibold leading-snug text-ink-900">
-                      {h.label}
-                    </span>
-                  </div>
-                ))}
-              </div>
-
-              <BookDemoButton variant="register" className="btn-primary mt-6 w-full shadow-[0_10px_24px_-10px_rgba(44,183,125,0.7)]">
-                Register Now
-                <Arrow />
-              </BookDemoButton>
-            </div>
-
-            <div className="flex flex-col rounded-2xl border border-ink-300/60 bg-ink-100 p-7 md:p-8">
-              <div className="text-lg font-bold text-ink-900">
-                What Do You Get with LOTS247 RoadCare?
-              </div>
-              <ul className="mt-7 grid gap-x-6 gap-y-6 sm:grid-cols-2">
-                {summary.map((item) => {
-                  const label = typeof item === "string" ? item : item.label;
-                  return (
-                    <li
-                      key={label}
-                      className={`flex items-start gap-3 text-[14px] font-semibold leading-6 text-ink-900 ${
-                        typeof item === "string" && label !== "Value-Added Services on Pay Per Use"
-                          ? ""
-                          : "sm:col-span-2"
-                      }`}
-                    >
-                      <Check filled large />
-                      <div>
-                        <span>{label}</span>
-                        {typeof item !== "string" && (
-                          <ul className="mt-2 flex flex-wrap gap-1.5">
-                            {item.items.map((sub) => (
-                              <li
-                                key={sub}
-                                className="rounded-full border border-accent/30 bg-accent/10 px-2.5 py-0.5 text-[12px] font-medium leading-5 text-ink-700"
-                              >
-                                {sub}
-                              </li>
-                            ))}
-                          </ul>
-                        )}
-                      </div>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
+            ))}
           </div>
+
+          <div className="mx-auto mt-8 max-w-6xl overflow-x-auto rounded-2xl border border-ink-300/60 bg-white">
+            <table className="w-full min-w-[760px] text-left">
+              <thead>
+                <tr className="bg-[#0F172A] text-[14px] font-bold text-white">
+                  <th className="px-6 py-4">What is included</th>
+                  {retailPlans.map((p) => (
+                    <th key={p.name} className="w-[20%] px-4 py-4 text-center">
+                      {p.name}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              {planComparison.map((g) => (
+                <tbody key={g.group}>
+                  <tr className="bg-accent-soft">
+                    <td
+                      colSpan={4}
+                      className="px-6 py-2.5 text-[12px] font-bold uppercase tracking-wider text-accent-dark"
+                    >
+                      {g.group}
+                    </td>
+                  </tr>
+                  {g.rows.map((r) => (
+                    <tr key={r.label} className="border-t border-ink-300/50">
+                      <td className="px-6 py-4 align-top">
+                        <div className="text-[14px] font-semibold text-ink-900 md:whitespace-nowrap">{r.label}</div>
+                      </td>
+                      {r.values.map((v, i) => (
+                        <td
+                          key={i}
+                          className={`px-4 py-4 text-center align-top text-[14px] font-medium text-ink-900 ${
+                            retailPlans[i].popular ? "bg-secondary-soft/40" : ""
+                          }`}
+                        >
+                          {v}
+                          {r.subs?.[i] ? (
+                            <div className="mt-1 text-[12px] leading-snug text-ink-700">
+                              {r.subs[i]}
+                            </div>
+                          ) : null}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              ))}
+            </table>
+          </div>
+
+          <p className="mx-auto mt-5 max-w-6xl text-[13px] leading-relaxed text-ink-700">
+            Prices are per vehicle, inclusive of GST, for private cars and two-wheelers
+            registered in India. Challan penalties, court fees and government charges are
+            payable by the member. Included services reset at the start of each plan year and
+            do not carry forward. Helpline and challan services are available from day one;
+            on-the-spot services open after the waiting period.
+          </p>
         </div>
       </section>
 
       {/* Why choose */}
       <section className="bg-[#0F172A] py-20 md:py-24">
         <div className="container-x">
-          <Heading title="Why Choose LOTS247 RoadCare?" dark />
+          <Heading title="Why choose LOTS247 RoadCare?" dark />
           <div className="mx-auto mt-12 grid max-w-6xl gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {benefits.map((b, i) => (
               <div

@@ -44,10 +44,11 @@ const cols = [
   {
     title: "Solutions",
     links: [
-      { l: "Sarathi", h: "/solutions#sarathi" },
-      { l: "RoadCare", h: "/solutions/care" },
-      { l: "VCare", h: "/solutions#vcare" },
-      { l: "BSafe", h: "/solutions#bsafe" },
+      { l: "RoadCare", h: "/solutions/private-vehicle-owners/roadcare" },
+      { l: "Sarathi", h: "https://lots247.in/" },
+      { l: "Sahayak", h: "/solutions/commercial-vehicle-owners/sahayak" },
+      { l: "BSafe", h: "/solutions/enterprise/bsafe" },
+      { l: "VCare", h: "/solutions/enterprise/vcare" },
     ],
   },
   {

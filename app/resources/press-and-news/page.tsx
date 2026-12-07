@@ -101,7 +101,7 @@ export default function PressAndNewsPage() {
 
       <section className="section bg-white">
         <div className="container-x">
-          <h2 className="h2 text-ink-900">Featured Stories</h2>
+          <h2 className="h2 text-ink-900">Featured stories</h2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {featured.map((item) => (
               <article
@@ -113,7 +113,7 @@ export default function PressAndNewsPage() {
                     {item.outlet}
                   </span>
                 </div>
-                <h3 className="mt-6 text-lg font-bold leading-snug md:text-xl">
+                <h3 className="mt-6 text-lg font-bold md:text-xl">
                   <Link
                     href={item.href}
                     className="text-ink-900 transition-colors hover:text-accent"

@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const apis = [
   {
-    name: "Vehicle RC Verification API",
+    name: "Vehicle RC verification API",
     desc: "Fetch RC details, ownership, permits and fitness in real time.",
     href: "/apis/vehicle-rc-verification",
     icon: (
@@ -15,7 +15,7 @@ const apis = [
     ),
   },
   {
-    name: "Driving Licence Verification API",
+    name: "Driving licence verification API",
     desc: "Verify DL validity, class and holder details across all states.",
     href: "/apis/driving-license",
     icon: (
@@ -27,7 +27,7 @@ const apis = [
     ),
   },
   {
-    name: "Vehicle Challan Check API",
+    name: "Vehicle challan check API",
     desc: "Pull pending, resolved and court challans across 28 states.",
     href: "/apis/challan",
     icon: (
@@ -40,14 +40,14 @@ const apis = [
   },
 ];
 
-export function ApisSection() {
+export function ApisSection({
+  title = "Integrate legal infrastructure into your product",
+}: { title?: string } = {}) {
   return (
     <section className="section relative overflow-hidden bg-ink-900 text-white">
       <div className="container-x relative grid gap-12 lg:grid-cols-2 lg:gap-28">
         <div className="min-w-0">
-          <h2 className="h2 text-white">
-            Integrate legal infrastructure into your product
-          </h2>
+          <h2 className="h2 text-white">{title}</h2>
           <ul className="mt-8 flex flex-col gap-4">
             {apis.map((a) => (
               <li key={a.name}>

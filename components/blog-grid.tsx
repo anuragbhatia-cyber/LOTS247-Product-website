@@ -56,7 +56,7 @@ export function BlogGrid({
                 className="object-cover"
               />
             </div>
-            <h3 className="mt-5 line-clamp-3 text-lg font-semibold leading-snug text-ink-900">
+            <h3 className="mt-5 line-clamp-3 text-lg font-semibold text-ink-900">
               {b.title}
             </h3>
             <p className="mt-3 line-clamp-3 flex-1 text-[15px] leading-relaxed text-ink-700">

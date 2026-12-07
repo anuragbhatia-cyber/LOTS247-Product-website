@@ -39,7 +39,7 @@ export function Industries() {
             <p className="text-[13px] font-semibold uppercase tracking-[0.18em] text-accent">
               Industries we cater to
             </p>
-            <h2 className="mt-6 text-[40px] font-bold leading-[1.1] tracking-[-0.02em] text-white md:text-[52px] lg:text-[56px]">
+            <h2 className="mt-6 text-[40px] font-bold tracking-[-0.02em] text-white md:text-[52px] lg:text-[56px]">
               Built for every corner of India's mobility economy
             </h2>
             <p className="mt-6 max-w-md text-lg leading-[1.6] text-white/70">
@@ -59,7 +59,7 @@ export function Industries() {
                   <div className="text-[13px] font-semibold uppercase tracking-[0.14em] text-ink-700">
                     LOTS247 Enterprise
                   </div>
-                  <h3 className="mt-1 text-[20px] font-semibold leading-tight text-ink-900">
+                  <h3 className="mt-1 text-[20px] font-semibold text-ink-900">
                     Industries served across India
                   </h3>
                 </div>

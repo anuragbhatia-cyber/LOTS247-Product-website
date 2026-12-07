@@ -8,7 +8,7 @@ export type Capability = {
 export const capabilities: Capability[] = [
   {
     slug: "driver-insurance",
-    title: "Driver Insurance",
+    title: "Driver insurance",
     desc: "Protect drivers with comprehensive insurance coverage for accidents, injuries, and roadside incidents, backed by fast claims and 24×7 support.",
     image: {
       src: "/capability-driver-insurance.png",
@@ -19,7 +19,7 @@ export const capabilities: Capability[] = [
   },
   {
     slug: "challan",
-    title: "Challan Management",
+    title: "Challan management",
     desc: "Track, verify, resolve, and manage traffic challans through a centralized platform with complete visibility and control.",
     image: {
       src: "/capability-challan.png",
@@ -30,7 +30,7 @@ export const capabilities: Capability[] = [
   },
   {
     slug: "compliance",
-    title: "Compliance Monitoring",
+    title: "Compliance monitoring",
     desc: "Monitor RC, fitness, pollution, permits, insurance, and other vehicle documentation to ensure continuous compliance.",
     image: {
       src: "/capability-compliance.png",
@@ -41,7 +41,7 @@ export const capabilities: Capability[] = [
   },
   {
     slug: "reports",
-    title: "VCS & Reports",
+    title: "VCS & reports",
     desc: "Generate vehicle compliance reports, legal summaries, and actionable insights to support faster operational and regulatory decision-making.",
     image: {
       src: "/capability-reports.png",
@@ -52,7 +52,7 @@ export const capabilities: Capability[] = [
   },
   {
     slug: "api",
-    title: "API Integrations",
+    title: "API integrations",
     desc: "Integrate legal, compliance, and vehicle data seamlessly into your existing fleet management and enterprise systems.",
     image: {
       src: "/capability-api.png",
@@ -63,7 +63,7 @@ export const capabilities: Capability[] = [
   },
   {
     slug: "knowledge",
-    title: "Knowledge Base",
+    title: "Knowledge base",
     desc: "Access a comprehensive repository of legal guides, compliance resources, regulatory updates, and operational best practices for vehicles and fleets.",
     image: {
       src: "/capability-knowledge.png",

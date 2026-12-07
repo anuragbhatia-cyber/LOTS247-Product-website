@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { Fragment, useEffect, useState } from "react";
-import { BookDemoButton } from "@/components/book-demo-button";
+import { BookDemoButton, type PlanOption } from "@/components/book-demo-button";
 
 const steps = [
   {
@@ -29,10 +29,10 @@ const steps = [
     title: "Choose your plan",
     desc: "Activate Sarathi at just ₹3/day for 24×7 on-call, on-site legal and challan resolution.",
     image: {
-      src: "/device-step-plan-v3.webp",
+      src: "/device-step-plan-v4.png",
       width: 1471,
       height: 2582,
-      alt: "LOTS247 mobile app — Choose your Sarathi plan screen",
+      alt: "LOTS247 mobile app — Choose your plan screen with Activate LOTS247 and the list of included services",
     },
   },
   {
@@ -52,9 +52,13 @@ const AUTOPLAY_MS = 5000;
 export function HowItWorks({
   ctaLabel = "Book a demo",
   ctaVariant = "demo",
+  product,
+  plans,
 }: {
   ctaLabel?: string;
   ctaVariant?: "demo" | "register";
+  product?: string;
+  plans?: PlanOption[];
 } = {}) {
   const [active, setActive] = useState(0);
 
@@ -127,7 +131,7 @@ export function HowItWorks({
             </ol>
 
             <div className="mt-16 pl-[60px]">
-              <BookDemoButton variant={ctaVariant} className="btn-primary flex w-full max-w-sm items-center justify-center gap-2">
+              <BookDemoButton variant={ctaVariant} product={product} plans={plans} className="btn-primary flex w-full max-w-sm items-center justify-center gap-2">
                 {ctaLabel}
                 <svg
                   viewBox="0 0 20 20"

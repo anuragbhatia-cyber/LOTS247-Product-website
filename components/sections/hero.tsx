@@ -2,8 +2,8 @@ import Image from "next/image";
 import { BookDemoButton } from "@/components/book-demo-button";
 
 const slide = {
-  headingTop: "India's First Roadside",
-  headingBottom: "Legal Assistance",
+  headingTop: "India's first roadside",
+  headingBottom: "legal assistance",
   sub: "24×7 roadside legal assistance, compliance automation, challan management, and legal operations — all on a single platform built for fleets, mobility companies, and vehicle owners.",
   primaryCta: { label: "Book a demo", href: "/contact" },
   secondaryCta: { label: "Login", href: "https://dashboard.lots247.in/login" },
@@ -26,7 +26,7 @@ export function Hero() {
       <div className="container-x">
         <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-10">
           <div>
-            <h1 className="text-[32px] font-bold leading-[1.1] tracking-[-0.02em] text-ink-900 md:text-[44px] lg:text-[52px] xl:text-[56px]">
+            <h1 className="text-[32px] font-bold tracking-[-0.02em] text-ink-900 md:text-[44px] lg:text-[52px] xl:text-[56px]">
               {slide.headingTop}
               <br />
               {slide.headingBottom}

@@ -14,7 +14,7 @@ const blogs = [
   {
     slug: "fleet-compliance-in-india",
     title:
-      "Fleet Compliance in India — How Commercial Vehicle Owners Can Reduce Challans, Legal Risks, Downtime and Operational Losses",
+      "Fleet compliance in India — how commercial vehicle owners can reduce challans, legal risks, downtime and operational losses",
     desc: "Running a commercial vehicle fleet in India is not simply about adding more vehicles and increasing trips. Every vehicle comes with legal, regulatory, documentation, safety, and compliance responsibilities that, if unmonitored, can quickly turn into challans, detention, delays, and losses.",
     date: "Aug 24, 2026",
     image: "/blog-fleet-compliance.png",
@@ -23,7 +23,7 @@ const blogs = [
   {
     slug: "lots247-roadside-legal-assistance",
     title:
-      "LOTS247 — 24×7 Roadside Legal Assistance and Compliance Support for Commercial Vehicle Owners in India",
+      "LOTS247 — 24×7 roadside legal assistance and compliance support for commercial vehicle owners in India",
     desc: "India's transport and logistics sector depends on millions of commercial vehicles moving every day. For vehicle owners, fleet operators, and driver-cum-owners, keeping a vehicle on the road involves far more than fuel, maintenance, and route planning.",
     date: "Aug 20, 2026",
     image: "/blog-roadside-legal-assistance.png",
@@ -47,7 +47,7 @@ export default function BlogsPage() {
     <main>
       <section className="section bg-surface-alt">
         <div className="container-x">
-          <SectionHeader title="Featured Article" />
+          <SectionHeader as="h1" title="The LOTS247 blog" />
           <article className="mt-14 grid gap-8 rounded-2xl border border-ink-300/60 bg-white p-6 md:grid-cols-[1.1fr_1fr] md:items-center md:p-10">
             <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-surface-alt">
               <Image
@@ -63,7 +63,7 @@ export default function BlogsPage() {
               <div className="inline-flex w-fit items-center rounded-full bg-brand-soft px-3 py-1 text-xs font-semibold text-brand">
                 Featured
               </div>
-              <h2 className="mt-4 text-2xl font-bold leading-snug text-ink-900 md:text-3xl">
+              <h2 className="mt-4 text-2xl font-bold text-ink-900 md:text-3xl">
                 {featured.title}
               </h2>
               <p className="mt-3 line-clamp-3 text-[15px] leading-relaxed text-ink-700">

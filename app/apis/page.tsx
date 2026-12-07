@@ -25,7 +25,7 @@ export default function ApisPage() {
         title="Integrate legal infrastructure into your product"
         sub="Build legal and compliance capabilities directly into your platform with LOTS247 APIs. Developer-friendly APIs with enterprise-grade reliability."
       />
-      <ApisSection />
+      <ApisSection title="Verify vehicles, licences and challans in real time" />
       <section className="section bg-white" id="endpoints">
         <div className="container-x">
           <SectionHeader

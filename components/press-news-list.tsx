@@ -30,7 +30,7 @@ export function PressNewsList({ items }: { items: NewsItem[] }) {
   return (
     <>
       <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-        <h2 className="h2 text-ink-900">All News</h2>
+        <h2 className="h2 text-ink-900">All news</h2>
         <div className="flex flex-wrap gap-2">
           <FilterPill
             active={filter === "all"}
