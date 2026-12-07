@@ -9,7 +9,6 @@ import { ApisSection } from "@/components/sections/apis";
 import { Metrics } from "@/components/sections/metrics";
 import { Stories } from "@/components/sections/stories";
 import { Recognition } from "@/components/sections/recognition";
-import { PricingPreview } from "@/components/sections/pricing-preview";
 import { SarathiOffer } from "@/components/sections/sarathi-offer";
 import { Blogs } from "@/components/sections/blogs";
 import { Faq } from "@/components/sections/faq";
@@ -31,7 +30,6 @@ export default function Home() {
       <SarathiOffer />
       <Stories />
       <Recognition />
-      <PricingPreview />
       <Blogs />
       <Faq />
       <FinalCta />

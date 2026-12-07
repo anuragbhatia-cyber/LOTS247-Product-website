@@ -84,14 +84,14 @@ function LabelDisplay({ label }: { label: string | string[] }) {
   return <span className="text-[14px] font-medium text-ink-700">{label}</span>;
 }
 
-export function PricingPreview() {
+export function PricingPreview({
+  title = "Flexible plans for every stage of growth",
+}: { title?: string } = {}) {
   return (
     <section className="section bg-surface-alt" id="pricing">
       <div className="container-x">
         <div className="mx-auto max-w-5xl text-center">
-          <h2 className="h2 text-ink-900 md:whitespace-nowrap">
-            Flexible plans for every stage of growth
-          </h2>
+          <h2 className="h2 text-ink-900 md:whitespace-nowrap">{title}</h2>
         </div>
 
         <div className="mx-auto mt-14 max-w-5xl overflow-hidden rounded-3xl border border-ink-300/60 bg-white">
@@ -157,10 +157,10 @@ export function PricingPreview() {
         <div className="mx-auto mt-14 max-w-5xl rounded-2xl border border-ink-300/60 bg-white p-6 shadow-card md:p-10">
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:items-start">
             <div>
-              <h3 className="h3 text-ink-900 !leading-tight">
+              <h3 className="h3 text-ink-900">
                 Explore
                 <br />
-                <span className="text-accent">Business Add-Ons</span>
+                <span className="text-accent">business add-ons</span>
               </h3>
             </div>
 

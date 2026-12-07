@@ -14,9 +14,9 @@ export function DashboardGallery() {
               }`}
             >
               <div>
-                <h3 className="text-2xl font-bold text-ink-900 md:text-3xl">
+                <h2 className="text-2xl font-bold text-ink-900 md:text-3xl">
                   {c.title}
-                </h3>
+                </h2>
                 <p className="mt-4 text-[15px] leading-[1.7] text-ink-700">
                   {c.desc}
                 </p>

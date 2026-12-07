@@ -20,9 +20,16 @@ body {
   background: #FFFFFF;
 }
 
+/* Headings: sentence case as written, one line-height scale site-wide.
+   !important so Tailwind font-size utilities (which bundle a line-height)
+   can't override it per heading. */
 h1, h2, h3, h4, h5, h6 {
-  text-transform: capitalize;
+  text-wrap: balance;
 }
+h1 { line-height: 1.1 !important; }
+h2 { line-height: 1.15 !important; }
+h3 { line-height: 1.25 !important; }
+h4, h5, h6 { line-height: 1.35 !important; }
 
 .container-x {
   @apply mx-auto max-w-container px-6 md:px-14 lg:px-20;
@@ -39,15 +46,15 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .h1 {
-  @apply text-4xl md:text-5xl lg:text-[56px] font-bold leading-[1.1] tracking-[-0.02em] capitalize;
+  @apply text-4xl md:text-5xl lg:text-[56px] font-bold tracking-[-0.02em];
 }
 
 .h2 {
-  @apply text-3xl md:text-4xl lg:text-[44px] font-bold leading-[1.15] tracking-[-0.02em] capitalize;
+  @apply text-3xl md:text-4xl lg:text-[44px] font-bold tracking-[-0.02em];
 }
 
 .h3 {
-  @apply text-2xl md:text-[28px] font-bold leading-[1.25] tracking-[-0.01em] capitalize;
+  @apply text-2xl md:text-[28px] font-bold tracking-[-0.01em];
 }
 
 .lead {
@@ -85,7 +92,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 .nav-link::before {
   content: attr(data-text);
-  font-weight: 600;
+  font-weight: 500;
   visibility: hidden;
   height: 0;
   overflow: hidden;

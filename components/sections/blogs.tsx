@@ -5,7 +5,7 @@ import { SectionHeader, ArrowIcon } from "@/components/ui";
 const blogs = [
   {
     slug: "fleet-compliance-in-india",
-    title: "Fleet Compliance in India — Reducing Challans and Downtime…",
+    title: "Fleet compliance in India — reducing challans and downtime…",
     desc: "Running a commercial vehicle fleet in India is not simply about adding more vehicles and increasing trips. Every vehicle comes with legal, regulatory, documentation, safety, and compliance responsibilities.",
     date: "Aug 24, 2026",
     image: "/blog-fleet-compliance.png",
@@ -13,7 +13,7 @@ const blogs = [
   },
   {
     slug: "lots247-roadside-legal-assistance",
-    title: "24×7 Roadside Legal Assistance for Commercial Vehicles",
+    title: "24×7 roadside legal assistance for commercial vehicles",
     desc: "India's transport and logistics sector depends on millions of commercial vehicles moving every day. Keeping a vehicle on the road involves far more than fuel, maintenance, and route planning.",
     date: "Aug 20, 2026",
     image: "/blog-roadside-legal-assistance.png",
@@ -21,7 +21,7 @@ const blogs = [
   },
   {
     slug: "roadside-legal-delays-hidden-cost",
-    title: "The Hidden Cost of Roadside Legal Delays for Indian Fleets",
+    title: "The hidden cost of roadside legal delays for Indian fleets",
     desc: "For a commercial vehicle, time on the road directly influences business performance. A truck at a checkpoint or a delivery caught up in a documentation dispute can create consequences that extend beyond the immediate legal issue.",
     date: "Aug 18, 2026",
     image: "/blog-roadside-legal-delays.png",
@@ -33,7 +33,7 @@ export function Blogs() {
   return (
     <section className="section bg-white">
       <div className="container-x">
-        <SectionHeader title="The LOTS247 Blog" />
+        <SectionHeader title="The LOTS247 blog" />
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {blogs.map((b) => (
             <article
@@ -49,7 +49,7 @@ export function Blogs() {
                   className="object-cover"
                 />
               </div>
-              <h3 className="mt-4 line-clamp-3 flex-1 text-[17px] font-semibold leading-snug text-ink-900">
+              <h3 className="mt-4 line-clamp-3 flex-1 text-[17px] font-semibold text-ink-900">
                 {b.title}
               </h3>
               <div className="mt-4 text-xs text-ink-500">{b.date}</div>

@@ -233,7 +233,7 @@ const sections: LegalSection[] = [
 export default function PrivacyPolicyPage() {
   return (
     <LegalDoc
-      title="Privacy Policy"
+      title="Privacy policy"
       effectiveDate="1 September 2026"
       intro={
         <>

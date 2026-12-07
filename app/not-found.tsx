@@ -12,7 +12,7 @@ export default function NotFound() {
       <div className="container-x">
         <div className="mx-auto max-w-2xl text-center">
           <p className="eyebrow">Error 404</p>
-          <h1 className="mt-5 font-mono text-[128px] font-bold leading-none tracking-[-0.04em] text-ink-900 md:text-[180px]">
+          <h1 className="mt-5 font-mono text-[128px] font-bold !leading-none tracking-[-0.04em] text-ink-900 md:text-[180px]">
             404
           </h1>
           <h2 className="mt-6 text-3xl font-bold tracking-[-0.01em] text-ink-900 md:text-4xl">

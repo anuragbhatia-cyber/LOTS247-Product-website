@@ -19,7 +19,7 @@ export default function PricingPage() {
         primaryCta={{ label: "Book a demo", href: "/contact" }}
         secondaryCta={{ label: "Login", href: "/login" }}
       />
-      <PricingPreview />
+      <PricingPreview title="Compare plans" />
       <Faq />
       <FinalCta />
     </main>

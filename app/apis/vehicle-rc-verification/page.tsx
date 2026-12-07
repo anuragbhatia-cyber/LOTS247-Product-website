@@ -7,9 +7,9 @@ import { Faq } from "@/components/sections/faq";
 import { IndustryIcon, type IndustryIconName } from "@/components/industry-icon";
 
 export const metadata: Metadata = {
-  title: "Vehicle RC Verification API — LOTS247",
+  title: "Vehicle RC verification API — LOTS247",
   description:
-    "Verify and access essential vehicle registration details through the LOTS247 Vehicle RC Verification API. Structured vehicle data for insurance, fleet, logistics, fintech, mobility and automotive services.",
+    "Verify and access essential vehicle registration details through the LOTS247 vehicle RC verification API. Structured vehicle data for insurance, fleet, logistics, fintech, mobility and automotive services.",
 };
 
 const outputFields = [
@@ -91,11 +91,11 @@ const industries: { title: string; desc: string; icon: IndustryIconName }[] = [
 
 const faqs = [
   {
-    q: "What is the Vehicle RC Verification API?",
-    a: "The LOTS247 Vehicle RC Verification API enables businesses to retrieve and verify essential vehicle registration details using a vehicle registration number. It helps automate vehicle verification processes and reduces dependency on manual checks.",
+    q: "What is the vehicle RC verification API?",
+    a: "The LOTS247 vehicle RC verification API enables businesses to retrieve and verify essential vehicle registration details using a vehicle registration number. It helps automate vehicle verification processes and reduces dependency on manual checks.",
   },
   {
-    q: "How does the Vehicle RC Verification API work?",
+    q: "How does the vehicle RC verification API work?",
     a: "Simply provide the vehicle registration number as an input through the API. The API processes the request and returns the available vehicle registration and related details in a structured response.",
   },
   {
@@ -104,10 +104,10 @@ const faqs = [
   },
   {
     q: "Can the API be integrated into an existing platform?",
-    a: "Yes. The LOTS247 Vehicle RC Verification API is designed for seamless integration into existing websites, applications, dashboards, fleet management systems, and other business workflows.",
+    a: "Yes. The LOTS247 vehicle RC verification API is designed for seamless integration into existing websites, applications, dashboards, fleet management systems, and other business workflows.",
   },
   {
-    q: "Which industries can use the Vehicle RC Verification API?",
+    q: "Which industries can use the vehicle RC verification API?",
     a: "The API can be used by insurance companies, fleet management businesses, logistics providers, NBFCs, financial institutions, automotive marketplaces, mobility platforms, vehicle rental companies, and other businesses that require vehicle verification.",
   },
   {
@@ -123,11 +123,11 @@ const faqs = [
     a: "Yes. By automating the retrieval of vehicle information, the API helps businesses reduce manual data checks, improve operational efficiency, and streamline vehicle verification workflows.",
   },
   {
-    q: "Who can use the LOTS247 Vehicle RC Verification API?",
-    a: "Any business or platform that requires vehicle verification or vehicle-related information can explore the LOTS247 Vehicle RC Verification API based on their operational requirements.",
+    q: "Who can use the LOTS247 vehicle RC verification API?",
+    a: "Any business or platform that requires vehicle verification or vehicle-related information can explore the LOTS247 vehicle RC verification API based on their operational requirements.",
   },
   {
-    q: "How can I integrate the LOTS247 Vehicle RC Verification API into my business?",
+    q: "How can I integrate the LOTS247 vehicle RC verification API into my business?",
     a: "You can connect with the LOTS247 team to understand the API capabilities, integration process, and the solution best suited for your business requirements.",
   },
 ];
@@ -160,7 +160,7 @@ export default function VehicleRcVerificationApiPage() {
         <div className="container-x relative">
           <div className="mx-auto max-w-5xl text-center">
             <h1 className="h1 text-white xl:whitespace-nowrap">
-              Vehicle RC Verification API
+              Vehicle RC verification API
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-[1.6] text-white/80">
               Simplify vehicle verification workflows with structured vehicle
@@ -181,10 +181,10 @@ export default function VehicleRcVerificationApiPage() {
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
               <h2 className="h2 text-ink-900">
-                Simplify Vehicle Verification with LOTS247
+                Simplify vehicle verification with LOTS247
               </h2>
               <p className="mt-5 text-lg leading-[1.6] text-ink-700">
-                The LOTS247 Vehicle RC Verification API enables businesses to
+                The LOTS247 vehicle RC verification API enables businesses to
                 verify and retrieve essential vehicle registration information
                 using a vehicle registration number.
               </p>
@@ -211,7 +211,7 @@ export default function VehicleRcVerificationApiPage() {
       <section className="section bg-surface-alt">
         <div className="container-x">
           <SectionHeader
-            title="Simple, Fast & Seamless Verification"
+            title="Simple, fast & seamless verification"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {steps.map((s, idx) => (
@@ -255,7 +255,7 @@ export default function VehicleRcVerificationApiPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
-              <h2 className="h2 mt-4 text-ink-900">API Input</h2>
+              <h2 className="h2 mt-4 text-ink-900">API input</h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-700">
                 A single input is all the API needs to return a full vehicle
                 record.
@@ -289,7 +289,7 @@ export default function VehicleRcVerificationApiPage() {
 
             <div>
               <h2 className="h2 mt-4 text-ink-900">
-                Information Available Through the API
+                Information available through the API
               </h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-700">
                 Depending on data availability, the API can provide essential
@@ -314,7 +314,7 @@ export default function VehicleRcVerificationApiPage() {
       <section className="section bg-[#EDF1F7]">
         <div className="container-x">
           <SectionHeader
-            title="Why Use LOTS247 Vehicle RC Verification API?"
+            title="Why use the LOTS247 vehicle RC verification API?"
           />
           <div className="mt-14 flex flex-wrap justify-center gap-6">
             {benefits.map((b) => (
@@ -337,7 +337,7 @@ export default function VehicleRcVerificationApiPage() {
       <section className="section bg-white">
         <div className="container-x">
           <SectionHeader
-            title="Built for Multiple Industries"
+            title="Built for multiple industries"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {industries.map((i) => (

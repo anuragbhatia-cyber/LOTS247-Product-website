@@ -7,9 +7,9 @@ import { Faq } from "@/components/sections/faq";
 import { IndustryIcon, type IndustryIconName } from "@/components/industry-icon";
 
 export const metadata: Metadata = {
-  title: "Driving Licence Verification API — LOTS247",
+  title: "Driving licence verification API — LOTS247",
   description:
-    "Verify driving licence details quickly and seamlessly with the LOTS247 Driving Licence Verification API. Structured driver data for fleet, logistics, mobility, rentals, financial services and employment verification.",
+    "Verify driving licence details quickly and seamlessly with the LOTS247 driving licence verification API. Structured driver data for fleet, logistics, mobility, rentals, financial services and employment verification.",
 };
 
 const outputFields = [
@@ -84,11 +84,11 @@ const industries: { title: string; desc: string; icon: IndustryIconName }[] = [
 
 const faqs = [
   {
-    q: "What is the Driving Licence Verification API?",
-    a: "The LOTS247 Driving Licence Verification API enables businesses to verify and retrieve essential driving licence details using a driving licence number. It helps automate driver verification workflows and reduces dependency on manual checks.",
+    q: "What is the driving licence verification API?",
+    a: "The LOTS247 driving licence verification API enables businesses to verify and retrieve essential driving licence details using a driving licence number. It helps automate driver verification workflows and reduces dependency on manual checks.",
   },
   {
-    q: "How does the Driving Licence Verification API work?",
+    q: "How does the driving licence verification API work?",
     a: "Simply provide the driving licence number as an input through the API. The API processes the request and returns the available driving licence information in a structured response.",
   },
   {
@@ -100,7 +100,7 @@ const faqs = [
     a: "The primary input required is the driving licence number. Once submitted, the API processes the request and retrieves the available licence-related information.",
   },
   {
-    q: "Which industries can use the Driving Licence Verification API?",
+    q: "Which industries can use the driving licence verification API?",
     a: "The API can be used by fleet management companies, logistics providers, car rental services, mobility platforms, ride-hailing companies, financial institutions, insurance companies, and businesses involved in employment verification.",
   },
   {
@@ -109,7 +109,7 @@ const faqs = [
   },
   {
     q: "Can the API be integrated into an existing platform?",
-    a: "Yes. The LOTS247 Driving Licence Verification API is designed for seamless integration into websites, applications, dashboards, fleet management systems, mobility platforms, and other business workflows.",
+    a: "Yes. The LOTS247 driving licence verification API is designed for seamless integration into websites, applications, dashboards, fleet management systems, mobility platforms, and other business workflows.",
   },
   {
     q: "Can this API help reduce manual verification efforts?",
@@ -120,7 +120,7 @@ const faqs = [
     a: "Yes. Fleet management companies can use the API to verify driver licence details during onboarding and maintain streamlined driver verification processes across their operations.",
   },
   {
-    q: "How can I integrate the LOTS247 Driving Licence Verification API into my business?",
+    q: "How can I integrate the LOTS247 driving licence verification API into my business?",
     a: "You can connect with the LOTS247 team to understand the API capabilities, integration process, and the solution best suited for your business requirements.",
   },
 ];
@@ -153,7 +153,7 @@ export default function DrivingLicenceVerificationApiPage() {
         <div className="container-x relative">
           <div className="mx-auto max-w-5xl text-center">
             <h1 className="h1 text-white xl:whitespace-nowrap">
-              Driving Licence Verification API
+              Driving licence verification API
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-[1.6] text-white/80">
               Access essential driving licence information through a simple API
@@ -174,10 +174,10 @@ export default function DrivingLicenceVerificationApiPage() {
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
               <h2 className="h2 text-ink-900">
-                Simplify Driving Licence Verification with LOTS247
+                Simplify driving licence verification with LOTS247
               </h2>
               <p className="mt-5 text-lg leading-[1.6] text-ink-700">
-                The LOTS247 Driving Licence Verification API enables businesses
+                The LOTS247 driving licence verification API enables businesses
                 to verify and retrieve essential driving licence information
                 using a driving licence number.
               </p>
@@ -204,7 +204,7 @@ export default function DrivingLicenceVerificationApiPage() {
       <section className="section bg-surface-alt">
         <div className="container-x">
           <SectionHeader
-            title="Simple, Fast & Seamless Verification"
+            title="Simple, fast & seamless verification"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {steps.map((s, idx) => (
@@ -248,7 +248,7 @@ export default function DrivingLicenceVerificationApiPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
-              <h2 className="h2 mt-4 text-ink-900">API Input</h2>
+              <h2 className="h2 mt-4 text-ink-900">API input</h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-700">
                 A single input is all the API needs to return a full licence
                 record.
@@ -282,7 +282,7 @@ export default function DrivingLicenceVerificationApiPage() {
 
             <div>
               <h2 className="h2 mt-4 text-ink-900">
-                Information Available Through the API
+                Information available through the API
               </h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-700">
                 Depending on data availability, the API can provide essential
@@ -307,7 +307,7 @@ export default function DrivingLicenceVerificationApiPage() {
       <section className="section bg-[#EDF1F7]">
         <div className="container-x">
           <SectionHeader
-            title="Why Use LOTS247 Driving Licence Verification API?"
+            title="Why use the LOTS247 driving licence verification API?"
           />
           <div className="mt-14 flex flex-wrap justify-center gap-6">
             {benefits.map((b) => (
@@ -330,7 +330,7 @@ export default function DrivingLicenceVerificationApiPage() {
       <section className="section bg-white">
         <div className="container-x">
           <SectionHeader
-            title="Built for Multiple Industries"
+            title="Built for multiple industries"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {industries.map((i) => (

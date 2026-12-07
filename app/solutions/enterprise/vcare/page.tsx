@@ -7,97 +7,123 @@ import { SectionHeader } from "@/components/ui";
 import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
-  title: "BSafe — Vehicle Support Solution for Businesses | LOTS247",
+  title: "VCare — Enterprise Vehicle Support Solution | LOTS247",
   description:
-    "BSafe by LOTS247 is a comprehensive vehicle support solution for businesses managing multiple vehicles — 24×7 legal assistance, challan resolution, RTO support, compliance checks, dashboard access, and automated reports.",
+    "VCare by LOTS247 is a comprehensive enterprise vehicle support solution for large-scale vehicle operations — 24×7 legal assistance, bulk challan resolution, personalized reports, API integration, and dedicated account support.",
 };
 
 const includedInPlan = [
-  "Unlimited Vehicles",
+  "Unlimited Vehicle Coverage",
   "24×7 On-Call Resolution",
   "Challan-as-a-Service",
   "Dashboard Access",
-  "Access for 3 Users",
+  "Access for 10 Users",
   "Automated Reports",
+  "Personalized Reports",
   "WhatsApp Incident Updates",
-  "40,000 Coins for Compliance Checks",
+  "Bulk Challan Resolution",
+  "API Integration",
+  "Dedicated Account Manager",
+  "Value-Added Services",
+  "₹20,000 Worth of Add-Ons",
+  "1,00,000 Coins for Compliance Checks",
 ];
 
 const additionalServices = [
   { service: "On-Site Legal Resolution", offering: "Pay Per Use" },
-  { service: "Online Challan Resolution", offering: "₹49" },
-  { service: "Lok Adalat Resolution", offering: "₹1,000" },
-  { service: "Court Challan Resolution", offering: "₹2,000" },
-  { service: "RTO-as-a-Service", offering: "Pay Per Use" },
-  { service: "Value-Added Services", offering: "Pay Per Use" },
-  { service: "Dedicated Account Manager", offering: "Pay Per Use" },
+  { service: "Online Challan Resolution", offering: "₹39" },
+  { service: "Lok Adalat Resolution", offering: "As per Add-On B2" },
+  { service: "Court Challan Resolution", offering: "Pay Per Use" },
+  { service: "RTO-as-a-Service", offering: "Included" },
+  { service: "Value-Added Services", offering: "B1, B2, B3" },
+  { service: "Additional Add-On Value", offering: "Worth ₹20,000" },
 ];
 
 const features = [
   {
-    title: "Unlimited Vehicle Coverage",
-    desc: "Manage unlimited vehicles under a single BSafe account, making it easier to support growing vehicle operations without fixed vehicle limits.",
     icon: "truck",
+    title: "Unlimited Vehicle Coverage",
+    desc: "Manage unlimited vehicles under a single VCare account, making it ideal for businesses with large or growing fleets.",
   },
   {
-    title: "24×7 On-Call Resolution",
-    desc: "Get access to legal support and guidance whenever a vehicle-related issue requires immediate assistance.",
     icon: "phone",
+    title: "24×7 On-Call Resolution",
+    desc: "Get round-the-clock access to legal support and guidance for vehicle-related incidents and operational requirements.",
   },
   {
-    title: "On-Site Legal Resolution",
-    desc: "For situations requiring physical legal assistance, on-site legal resolution services can be availed on a pay-per-use basis.",
     icon: "pin",
+    title: "On-Site Legal Resolution",
+    desc: "For situations requiring physical legal assistance, on-site legal resolution services are available on a pay-per-use basis.",
   },
   {
-    title: "Challan-as-a-Service",
-    desc: "Manage challan-related requirements through a structured service offering covering different types of challan resolution.",
     icon: "doc",
+    title: "Challan-as-a-Service",
+    desc: "Manage vehicle challans through a centralized service covering challan tracking and resolution requirements.",
   },
   {
-    title: "Online Challan Resolution",
-    desc: "Resolve eligible online challans at a service fee of ₹49.",
     icon: "globe",
+    title: "Online Challan Resolution",
+    desc: "Resolve eligible online challans at a service fee of ₹39, helping businesses manage challan-related requirements efficiently at scale.",
   },
   {
-    title: "Lok Adalat Resolution",
-    desc: "Get assistance for eligible challan resolution through Lok Adalat at ₹1,000.",
     icon: "scale",
+    title: "Lok Adalat Resolution",
+    desc: "Get assistance for eligible Lok Adalat challan resolution as per the applicable Add-On B2 offering.",
   },
   {
-    title: "Court Challan Resolution",
-    desc: "Get support for court challan-related resolution at ₹2,000.",
     icon: "gavel",
+    title: "Court Challan Resolution",
+    desc: "Court challan resolution support is available on a pay-per-use basis, based on the nature and requirements of the case.",
   },
   {
-    title: "RTO-as-a-Service",
-    desc: "Access RTO-related services based on your business requirements on a pay-per-use basis.",
     icon: "cert",
+    title: "RTO-as-a-Service",
+    desc: "Access RTO-related services to support vehicle documentation and operational requirements.",
   },
   {
-    title: "Dashboard Access",
-    desc: "Get centralized access to manage vehicles, incidents, services, and other relevant operational information.",
     icon: "dash",
+    title: "Advanced Dashboard Access",
+    desc: "Get centralized visibility into vehicles, incidents, services, compliance, and operational activities through the LOTS247 dashboard.",
   },
   {
-    title: "Multi-User Access",
-    desc: "Allow up to 3 users to access and manage the dashboard.",
     icon: "users",
+    title: "Multi-User Access",
+    desc: "Allow up to 10 users to access and manage the dashboard, enabling better coordination across teams.",
   },
   {
-    title: "Automated Reports",
-    desc: "Access automated reports to maintain better visibility over vehicle-related activities and services.",
     icon: "report",
+    title: "Automated Reports",
+    desc: "Access automated reports to track vehicle-related activities and operational performance.",
   },
   {
-    title: "Incident Updates via WhatsApp",
-    desc: "Stay informed about incident updates and service progress through WhatsApp notifications.",
+    icon: "pencil",
+    title: "Personalized Reports",
+    desc: "Get customized reporting based on your business and operational requirements.",
+  },
+  {
     icon: "chat",
+    title: "Incident Updates via WhatsApp",
+    desc: "Receive relevant incident updates and service progress directly through WhatsApp.",
   },
   {
-    title: "Compliance Checks",
-    desc: "Use available credits for essential compliance checks including Challan Check, RC Verification, and Driving Licence Verification.",
+    icon: "layers",
+    title: "Bulk Challan Resolution",
+    desc: "Manage and process challan-related requirements across multiple vehicles through bulk resolution support.",
+  },
+  {
+    icon: "code",
+    title: "API Integration",
+    desc: "Integrate LOTS247 capabilities directly into your existing systems and workflows through API integration.",
+  },
+  {
+    icon: "headset",
+    title: "Dedicated Account Manager",
+    desc: "Get dedicated account support for better coordination, service management, and operational assistance.",
+  },
+  {
     icon: "shield",
+    title: "Compliance Checks",
+    desc: "Use 1,00,000 coins for essential compliance checks including Challan Verification, RC Verification, and Driving Licence Verification.",
   },
 ];
 
@@ -120,31 +146,38 @@ const iconPaths: Record<string, string> = {
     "M8 11a3 3 0 100-6 3 3 0 000 6zM16 13a3 3 0 100-6 3 3 0 000 6zM2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 20c0-3.3 2.7-6 6-6",
   report:
     "M4 4h16v16H4zM8 16v-4M12 16V8M16 16v-6",
+  pencil:
+    "M4 20h4l10-10-4-4L4 16zM14 6l4 4",
   chat: "M4 6a2 2 0 012-2h12a2 2 0 012 2v9a2 2 0 01-2 2h-7l-5 4v-4H6a2 2 0 01-2-2z",
+  layers:
+    "M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5",
+  code: "M9 8l-5 4 5 4M15 8l5 4-5 4M14 4l-4 16",
+  headset:
+    "M4 13v-1a8 8 0 0116 0v1M4 13a2 2 0 002 2h1v-5H6a2 2 0 00-2 2v1zM20 13a2 2 0 01-2 2v0a3 3 0 01-3 3h-2M20 13v-1a2 2 0 00-2-2h-1v5",
   shield:
     "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6l8-3zM9 12l2 2 4-4",
 };
 
 const problems = [
   {
-    title: "Legal Issues on the Road",
-    desc: "Unexpected police checking, roadside disputes, or legal situations can create operational disruptions.",
+    title: "Managing High Vehicle Volumes",
+    desc: "Tracking incidents and compliance across a growing number of vehicles can become difficult without a centralized system.",
   },
   {
-    title: "Challan Management",
-    desc: "Tracking and resolving challans across multiple vehicles can become difficult without a centralized process.",
+    title: "Complex Challan Management",
+    desc: "Large fleets may deal with multiple challans across vehicles, requiring structured tracking and bulk resolution capabilities.",
   },
   {
-    title: "Compliance Monitoring",
-    desc: "Keeping track of RC, challans, and driving licence information requires regular monitoring.",
+    title: "Lack of Operational Visibility",
+    desc: "Without centralized dashboards and reporting, decision-makers may struggle to get a complete view of vehicle operations.",
   },
   {
-    title: "Operational Visibility",
-    desc: "Without a centralized dashboard, vehicle-related incidents and activities can remain scattered across multiple channels.",
+    title: "Scattered Teams",
+    desc: "Multiple stakeholders require access to the same vehicle and incident information for better coordination.",
   },
   {
-    title: "Delayed Updates",
-    desc: "Teams may struggle to get timely updates regarding incidents and service requests.",
+    title: "Integration Challenges",
+    desc: "Businesses often need vehicle-related data and services to work seamlessly with their existing internal systems.",
   },
 ];
 
@@ -162,83 +195,86 @@ const summary = [
   "Unlimited Vehicle Coverage",
   "24×7 On-Call Resolution",
   "Challan-as-a-Service",
-  "Online Challan Resolution",
-  "Lok Adalat Assistance",
-  "Court Challan Resolution",
+  "Online Challan Resolution at ₹39",
+  "Lok Adalat Resolution Support",
+  "Court Challan Resolution Support",
+  "RTO-as-a-Service",
   "Dashboard Access",
-  "Access for 3 Users",
+  "Access for 10 Users",
   "Automated Reports",
+  "Personalized Reports",
   "WhatsApp Incident Updates",
-  "40,000 Coins for Compliance Checks",
-  "Challan, RC & DL Verification",
-  "RTO Services on Pay Per Use",
-  "On-Site Legal Resolution on Pay Per Use",
-  "Additional Value-Added Services",
+  "Bulk Challan Resolution",
+  "API Integration",
+  "Dedicated Account Manager",
+  "Value-Added Services",
+  "₹20,000 Worth of Add-Ons",
+  "1,00,000 Coins for Compliance Checks",
 ];
 
 const faqs = [
   {
-    q: "What is BSafe by LOTS247?",
-    a: "BSafe is a comprehensive vehicle support solution designed for businesses managing multiple vehicles. It brings together legal support, challan management, compliance checks, dashboard access, reporting, and other vehicle-related services under one platform.",
+    q: "What is VCare by LOTS247?",
+    a: "VCare is an enterprise-focused vehicle support solution designed for businesses managing large-scale vehicle operations. It combines legal support, challan management, compliance monitoring, reporting, integrations, and dedicated account support under one platform.",
   },
   {
-    q: "How many vehicles can be managed under BSafe?",
-    a: "BSafe allows businesses to manage unlimited vehicles under a single account.",
+    q: "How many vehicles can be managed under VCare?",
+    a: "VCare allows businesses to manage unlimited vehicles under a single account.",
   },
   {
-    q: "Does BSafe provide 24×7 support?",
-    a: "Yes. BSafe includes 24×7 On-Call Resolution to help users access support and guidance for vehicle-related legal situations.",
+    q: "How many users can access the VCare dashboard?",
+    a: "VCare provides dashboard access for up to 10 users, allowing multiple teams and stakeholders to coordinate through a centralized platform.",
   },
   {
-    q: "Is on-site legal resolution included in the plan?",
+    q: "Does VCare provide 24×7 support?",
+    a: "Yes. VCare includes 24×7 On-Call Resolution for vehicle-related legal support and assistance.",
+  },
+  {
+    q: "Does VCare include personalized reports?",
+    a: "Yes. VCare includes both automated reports and personalized reports, allowing businesses to access reporting based on their operational requirements.",
+  },
+  {
+    q: "Can VCare help manage challans in bulk?",
+    a: "Yes. VCare includes Bulk Challan Resolution, making it suitable for businesses managing challan requirements across multiple vehicles.",
+  },
+  {
+    q: "Does VCare support API integration?",
+    a: "Yes. VCare includes API Integration, allowing businesses to integrate relevant LOTS247 services into their existing systems and workflows.",
+  },
+  {
+    q: "Is a Dedicated Account Manager included?",
+    a: "Yes. VCare provides access to a Dedicated Account Manager for better service coordination and account support.",
+  },
+  {
+    q: "What are the 1,00,000 compliance coins used for?",
+    a: "The 1,00,000 coins can be utilized for compliance checks including Challan Verification, RC Verification, and Driving Licence Verification.",
+  },
+  {
+    q: "What value-added services are available?",
+    a: "VCare includes access to applicable value-added services under the B1, B2, and B3 add-on categories, with benefits worth up to ₹20,000, as per the plan offering.",
+  },
+  {
+    q: "Is on-site legal resolution included?",
     a: "On-site legal resolution is available on a pay-per-use basis, depending on the service requirement.",
   },
   {
-    q: "What challan services are available under BSafe?",
-    a: "BSafe provides Challan-as-a-Service support, including Online Challan Resolution, Lok Adalat Resolution, and Court Challan Resolution. The applicable charges vary depending on the type of resolution required.",
-  },
-  {
-    q: "Does BSafe provide RTO-related services?",
-    a: "Yes. RTO-as-a-Service is available on a pay-per-use basis, depending on the specific service requirement.",
-  },
-  {
-    q: "How many users can access the BSafe dashboard?",
-    a: "BSafe provides dashboard access for up to 3 users.",
-  },
-  {
-    q: "Are reports available under BSafe?",
-    a: "Yes. The plan includes automated reports to help businesses maintain visibility over vehicle-related activities and services.",
-  },
-  {
-    q: "Will I receive incident updates?",
-    a: "Yes. Relevant incident and service updates can be shared through WhatsApp.",
-  },
-  {
-    q: "What are the 40,000 coins used for?",
-    a: "The 40,000 coins can be utilized for compliance checks including Challan Verification, RC Verification, and Driving Licence Verification.",
-  },
-  {
-    q: "Can I get a dedicated account manager?",
-    a: "A Dedicated Account Manager is available as an additional pay-per-use service, based on business requirements.",
-  },
-  {
-    q: "Is API integration included in BSafe?",
-    a: "API integration is not included as part of the standard BSafe plan.",
+    q: "Who should choose VCare?",
+    a: "VCare is ideal for large fleet operators, logistics companies, transport businesses, mobility platforms, and enterprises that require advanced vehicle management, reporting, integrations, and dedicated support.",
   },
 ];
 
-export default function BSafePage() {
+export default function VCarePage() {
   return (
     <main>
       <section className="relative overflow-hidden bg-ink-900 pt-20 pb-20 text-white md:pt-24 md:pb-24 lg:pt-32 lg:pb-32">
         <div className="absolute inset-y-0 right-0 w-full lg:w-[62%]">
           <Image
-            src="/bsafe-hero-fleet.webp"
-            alt="Two vehicle owners standing beside a car, taxi and trucks at sunset"
+            src="/vcare-hero-fleet.webp"
+            alt="Truck, bus and van parked at a warehouse yard at sunset"
             fill
             priority
             sizes="(min-width: 1024px) 62vw, 100vw"
-            className="object-cover object-[center_40%]"
+            className="object-cover object-[70%_center]"
           />
           <div
             aria-hidden="true"
@@ -252,9 +288,12 @@ export default function BSafePage() {
         <div className="container-x relative">
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
             <div className="text-center lg:text-left">
-              <h1 className="h1 text-white">LOTS247 BSafe</h1>
+              <h1 className="h1 text-white">LOTS247 VCare</h1>
               <p className="mt-6 text-[15px] leading-relaxed text-white/80">
-                BSafe is LOTS247&apos;s vehicle support solution for businesses managing multiple vehicles — combining 24×7 legal assistance, challan resolution, RTO support, and compliance tracking on one platform.
+                VCare is LOTS247&rsquo;s enterprise vehicle support solution for
+                businesses managing large-scale operations — combining 24×7 legal
+                assistance, bulk challan management, API integration, and
+                dedicated account support in one ecosystem.
               </p>
               <div className="mt-8 flex justify-center lg:justify-start">
                 <Link
@@ -285,7 +324,7 @@ export default function BSafePage() {
 
       <section className="section bg-white">
         <div className="container-x">
-          <SectionHeader title="Managing Multiple Vehicles Shouldn't Mean Managing Multiple Problems" />
+          <SectionHeader title="Large fleets need more than basic vehicle support" />
           <div className="mt-14 flex flex-wrap justify-center gap-6">
             {problems.map((p) => (
               <div
@@ -301,21 +340,20 @@ export default function BSafePage() {
               </div>
             ))}
           </div>
-
         </div>
       </section>
 
       <section className="section bg-surface-alt">
         <div className="container-x">
-          <SectionHeader title="BSafe Annual Plan" />
+          <SectionHeader title="VCare annual plan" />
 
-          <div className="mx-auto mt-14 max-w-5xl">
-            <div className="grid gap-8 rounded-3xl border border-ink-300/60 bg-white p-8 shadow-card md:p-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-12">
+          <div className="mt-14 w-full">
+            <div className="grid gap-8 rounded-3xl border border-ink-300/60 bg-white p-8 shadow-card md:p-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:gap-16">
               <div>
-                <div className="inline-grid place-items-center rounded-xl bg-accent px-7 py-2">
+                <div className="inline-grid place-items-center rounded-xl bg-secondary px-7 py-2">
                   <Image
-                    src="/logo-bsafe.webp"
-                    alt="BSafe"
+                    src="/logo-vcare.webp"
+                    alt="VCare"
                     width={260}
                     height={80}
                     className="h-14 w-auto object-contain"
@@ -326,7 +364,7 @@ export default function BSafePage() {
                 </div>
                 <div className="mt-4 flex items-baseline gap-2">
                   <span className="text-5xl font-bold text-ink-900 md:text-6xl">
-                    ₹40,000
+                    ₹1,00,000
                   </span>
                 </div>
                 <p className="mt-2 text-[17px] font-medium text-ink-700">
@@ -374,7 +412,7 @@ export default function BSafePage() {
 
             <div className="mt-10">
               <h3 className="text-xl font-bold text-ink-900">
-                Additional Services Available
+                Additional services
               </h3>
               <div className="mt-6 overflow-hidden rounded-2xl border border-ink-300/60 bg-white">
                 <table className="w-full text-left">
@@ -412,7 +450,7 @@ export default function BSafePage() {
 
       <section className="section bg-white">
         <div className="container-x">
-          <SectionHeader title="Designed for Businesses Managing Multiple Vehicles" />
+          <SectionHeader title="Designed for large-scale vehicle operations" />
           <div className="mx-auto mt-12 grid max-w-5xl grid-cols-2 items-center justify-items-center gap-x-8 gap-y-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
             {clientLogos.map((c) => (
               <div key={c.src} className="relative h-10 w-full max-w-[140px]">
@@ -432,7 +470,7 @@ export default function BSafePage() {
       <section className="section bg-[#EDF1F7]">
         <div className="container-x">
           <SectionHeader
-            title="Everything You Need to Manage Vehicle-Related Legal & Compliance Requirements"
+            title="Everything you need for large-scale vehicle operations"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {features.map((f) => (
@@ -472,7 +510,7 @@ export default function BSafePage() {
 
       <section className="bg-accent py-10 md:py-12">
         <div className="container-x">
-          <SectionHeader title="What Do You Get with BSafe?" dark />
+          <SectionHeader title="What do you get with VCare?" dark />
           <div className="mx-auto mt-10 max-w-5xl rounded-3xl border border-ink-300/60 bg-white p-8 shadow-card md:p-12">
             <ul className="grid gap-x-6 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
               {summary.map((item) => (

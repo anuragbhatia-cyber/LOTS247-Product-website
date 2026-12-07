@@ -25,7 +25,7 @@ export function LegalDoc({
             <div className="text-xs font-semibold uppercase tracking-[0.15em] text-ink-500">
               Legal
             </div>
-            <h1 className="mt-3 text-3xl font-bold leading-tight text-ink-900 md:text-4xl">
+            <h1 className="mt-3 text-3xl font-bold text-ink-900 md:text-4xl">
               {title}
             </h1>
             <p className="mt-3 text-sm text-ink-500">

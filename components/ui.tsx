@@ -24,12 +24,14 @@ export function SectionHeader({
   sub,
   dark = false,
   eyebrowVariant,
+  as: Tag = "h2",
 }: {
   eyebrow?: string;
   title: string;
   sub?: string;
   dark?: boolean;
   eyebrowVariant?: "brand" | "accent";
+  as?: "h1" | "h2";
 }) {
   return (
     <div className="mx-auto max-w-3xl text-center">
@@ -38,11 +40,11 @@ export function SectionHeader({
           {eyebrow}
         </Eyebrow>
       ) : null}
-      <h2
+      <Tag
         className={`h2 mt-4 ${dark ? "text-white" : "text-ink-900"}`}
       >
         {title}
-      </h2>
+      </Tag>
       {sub ? (
         <p
           className={`lead mt-5 ${dark ? "text-white/75" : "text-ink-700"}`}
