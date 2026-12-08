@@ -212,43 +212,55 @@ const reasons = [
 const faqs = [
   {
     q: "What is LOTS247 Sahayak?",
-    a: "LOTS247 Sahayak is an annual legal assistance membership for commercial vehicle owners and drivers. It gives you 24×7 on-call legal support, on-the-spot lawyer representation, challan resolution, and PUC, insurance and permit reminders under one plan.",
+    a: "LOTS247 Sahayak is an annual legal assistance membership for commercial vehicle owners and drivers. It brings together 24×7 on-call legal support, on-the-spot lawyer visits, challan resolution, compliance notifications and RTO and permit assistance. It is available in two plans: Sahayak Driver and Sahayak Pro.",
   },
   {
     q: "What is the price of LOTS247 Sahayak?",
-    a: "Sahayak is available in two plans: Sahayak Driver at ₹1,998 per year and Sahayak Pro at ₹4,998 per year.",
+    a: "Sahayak Driver is ₹1,998 per vehicle per year. Sahayak Pro is ₹4,998 per vehicle per year.",
   },
   {
     q: "What is the difference between Sahayak Driver and Sahayak Pro?",
-    a: "Sahayak Driver is built for cab, taxi and small commercial vehicles on city and regional routes. Sahayak Pro is built for owner-drivers on intercity and interstate routes, and adds an interstate support desk, more on-the-spot visits and challan resolutions, highway priority, vehicle and goods release priority, and national permit assistance.",
+    a: "Sahayak Driver is for cab, taxi and small commercial vehicle operators on city and regional routes. Sahayak Pro is for owner-drivers on intercity and interstate routes. Pro adds an interstate desk, highway priority, vehicle and goods release priority, national permit assistance, and more visits and challan resolutions.",
   },
   {
     q: "Is legal assistance available 24×7?",
-    a: "Yes. Both plans include unlimited 24×7 on-call legal support through our helpline and app.",
+    a: "Yes. Both plans include unlimited on-call support, 24×7. Sahayak Pro also includes an interstate desk.",
   },
   {
-    q: "How many on-the-spot visits are included?",
-    a: "Sahayak Driver includes 1 on-the-spot legal representation visit per year. Sahayak Pro includes 2 visits per year.",
+    q: "How many on-the-spot lawyer visits are included?",
+    a: "Sahayak Driver includes 1 visit a year. Sahayak Pro includes 2 visits a year.",
+  },
+  {
+    q: "How many challan resolutions are included?",
+    a: "Sahayak Driver includes 2 online and 1 court or Lok Adalat challan a year. Sahayak Pro includes 5 online and 2 court or Lok Adalat challans a year.",
   },
   {
     q: "Do I have to pay the challan amount separately?",
-    a: "Yes. Sahayak covers the legal assistance and resolution service. The challan fine itself is paid separately as decided by the authority.",
+    a: "Yes. Challan penalties, court fees and government charges are payable by the member.",
   },
   {
-    q: "Are PUC and insurance reminders included?",
-    a: "Yes. Both plans include PUC and insurance renewal reminders so your documents stay up to date.",
+    q: "What are highway priority and release priority?",
+    a: "They are Sahayak Pro benefits that give priority support on highways and priority assistance for the release of your vehicle and goods.",
+  },
+  {
+    q: "Are PUC and insurance notifications included?",
+    a: "Yes. Both plans include PUC and insurance renewal notifications.",
+  },
+  {
+    q: "Does Sahayak provide RTO and permit assistance?",
+    a: "Yes. Both plans include permit, fitness and PUC assistance. Sahayak Pro also includes national permit assistance.",
   },
   {
     q: "Is there a waiting period?",
-    a: "Yes. There is a 7-day waiting period for on-the-spot services after your membership is activated. On-call legal support is available right away.",
+    a: "Helpline and challan services are available from day one. On-the-spot services open after a 7-day waiting period.",
+  },
+  {
+    q: "How long is the membership valid, and do unused services carry forward?",
+    a: "The membership is valid for one year from activation. Unused services do not carry forward.",
   },
   {
     q: "Is LOTS247 Sahayak an insurance policy?",
     a: "No. Sahayak is a legal assistance membership, not an insurance policy.",
-  },
-  {
-    q: "How long is the membership valid?",
-    a: "Sahayak membership is valid for one year from the date of activation.",
   },
 ];
 

@@ -74,11 +74,13 @@ function PlanPicker({
   const [term, setTerm] = useState(plan.prices[0].term);
   const selected = plan.prices.find((p) => p.term === term) ?? plan.prices[0];
   const selectClass = `${inputClass} w-full appearance-none pr-10`;
+  // Opened from a plan card, the plan is already chosen, so only the duration is picked.
+  const showPlanSelect = plans.length > 1 && !defaultPlan;
 
   return (
     <>
       <div className="grid grid-cols-2 gap-3">
-        {plans.length > 1 ? (
+        {showPlanSelect ? (
           <label className="flex flex-col gap-1">
             <FieldLabel>Plan</FieldLabel>
             <div className="relative">
@@ -104,7 +106,7 @@ function PlanPicker({
         ) : (
           <input type="hidden" name="plan" value={plan.name} />
         )}
-        <label className={`flex flex-col gap-1 ${plans.length > 1 ? "" : "col-span-2"}`}>
+        <label className={`flex flex-col gap-1 ${showPlanSelect ? "" : "col-span-2"}`}>
           <FieldLabel>Duration</FieldLabel>
           <div className="relative">
             <select
