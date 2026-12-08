@@ -8,7 +8,7 @@ import { Faq } from "@/components/sections/faq";
 export const metadata: Metadata = {
   title: "Roadcare — Vehicle Legal Assistance for Private Owners | LOTS247",
   description:
-    "LOTS247 Roadcare is a vehicle legal assistance plan for private vehicle owners — 24×7 on-call resolution, challan-as-a-service, dashboard access, and WhatsApp incident updates for one vehicle at ₹999 for six months.",
+    "LOTS247 Roadcare is a vehicle legal assistance plan for private vehicle owners — 24×7 on-call resolution, challan-as-a-service, dashboard access, and WhatsApp incident updates, with plans from ₹498 a year per vehicle.",
 };
 
 const features = [
@@ -118,7 +118,7 @@ const benefits = [
   },
   {
     title: "Transparent Pricing",
-    desc: "A clear six-month plan at ₹999, with additional services available on pay-per-use when you need them.",
+    desc: "Three plans from ₹498 a year, with additional services available at member rates when you need them.",
   },
   {
     title: "Stay Informed on WhatsApp",
@@ -232,59 +232,67 @@ const planComparison: { group: string; rows: PlanRow[] }[] = [
 const faqs = [
   {
     q: "What is LOTS247 Roadcare?",
-    a: "LOTS247 Roadcare is a six-month roadside legal assistance subscription for private vehicle owners. It provides 24×7 on-call legal assistance, challan-related services, dashboard access, and incident updates via WhatsApp.",
+    a: "LOTS247 Roadcare is a roadside legal assistance subscription for private car and two-wheeler owners. It brings together 24×7 on-call legal support, challan assistance, PUC and insurance renewal notifications, and RTO assistance. It is available in three plans: Roadcare, Roadcare Plus and Roadcare Max.",
   },
   {
     q: "What is the price of LOTS247 Roadcare?",
-    a: "LOTS247 Roadcare is available at ₹999 per vehicle for six months.",
+    a: "Roadcare is ₹498 for 1 year. Roadcare Plus is ₹1,498 for 1 year or ₹2,998 for 3 years. Roadcare Max is ₹2,498 for 1 year or ₹4,980 for 3 years. Prices are per vehicle and inclusive of GST.",
   },
   {
-    q: "How many vehicles are covered under the subscription?",
-    a: "Each LOTS247 Roadcare subscription covers one private vehicle.",
+    q: "What is the difference between the three plans?",
+    a: "Roadcare is for owners who want a lawyer on call and online challans handled. Roadcare Plus adds 1 on-the-spot lawyer visit and 1 court or Lok Adalat challan resolution a year. Roadcare Max includes 2 on-the-spot visits, 2 court or Lok Adalat challan resolutions and 1 FIR filing service a year.",
+  },
+  {
+    q: "Which vehicles are covered?",
+    a: "Each subscription covers one private car or two-wheeler registered in India.",
   },
   {
     q: "Does LOTS247 Roadcare provide 24×7 legal assistance?",
-    a: "Yes. LOTS247 Roadcare includes 24×7 on-call legal assistance for vehicle-related roadside legal issues.",
+    a: "Yes. All three plans include unlimited on-call support, 24×7.",
   },
   {
-    q: "Is on-site legal assistance included in the subscription?",
-    a: "On-site legal assistance is available on a pay-per-use basis and is charged separately from the subscription fee.",
+    q: "Is on-the-spot legal assistance included?",
+    a: "In Roadcare, it is available at the member rate. Roadcare Plus includes 1 visit a year. Roadcare Max includes 2 visits a year.",
   },
   {
-    q: "Can I get assistance with my vehicle challans?",
-    a: "Yes. LOTS247 Roadcare includes Challan-as-a-Service, with assistance available for eligible online, Lok Adalat, court, and express challan resolution options.",
+    q: "Is FIR filing included?",
+    a: "Roadcare Max includes 1 FIR filing service a year, with a fixed scope. Other on-the-spot legal work is charged at member rates. In Roadcare and Roadcare Plus, on-the-spot legal work is charged as per the member rate card.",
   },
   {
-    q: "What are the challan resolution charges?",
-    a: "The applicable service charges are: Online Challan Resolution — ₹200, Lok Adalat Resolution — ₹1,000, Court Challan Resolution — ₹2,000, and Express Challan Resolution — ₹3,000. Resolution is subject to eligibility and applicable service conditions.",
+    q: "How many challan resolutions are included?",
+    a: "Roadcare includes 2 online challans a year. Roadcare Plus includes 4 online and 1 court or Lok Adalat challan a year. Roadcare Max includes 6 online and 2 court or Lok Adalat challans a year.",
+  },
+  {
+    q: "Do I have to pay the challan amount separately?",
+    a: "Yes. Challan penalties, court fees and government charges are payable by the member.",
+  },
+  {
+    q: "Can I view my challans and get alerts?",
+    a: "Yes. All plans include unlimited challan viewing and real-time challan alerts.",
+  },
+  {
+    q: "Are PUC and insurance renewal notifications included?",
+    a: "Yes. All three plans include both.",
   },
   {
     q: "Does LOTS247 Roadcare provide RTO assistance?",
-    a: "Yes. RTO-as-a-Service is available on a pay-per-use basis for applicable vehicle-related requirements.",
+    a: "Yes. Roadcare includes guidance and arrangement, Roadcare Plus includes priority arrangement, and Roadcare Max includes priority arrangement with doorstep paperwork. Government charges are payable by the member.",
   },
   {
-    q: "Does LOTS247 Roadcare include dashboard access?",
-    a: "Yes. Dashboard access is included in the LOTS247 Roadcare subscription.",
+    q: "Is there a waiting period?",
+    a: "Helpline and challan services are available from day one. On-the-spot services open after 7 days. The FIR filing service in Roadcare Max opens after 30 days.",
   },
   {
-    q: "Will I receive updates about my incident?",
-    a: "Yes. LOTS247 Roadcare includes incident updates through WhatsApp.",
+    q: "Do unused services carry forward?",
+    a: "No. Included services reset at the start of each plan year and do not carry forward.",
   },
   {
-    q: "Are automated and personalized reports included?",
-    a: "No. Automated reports and personalized reports are not included in the LOTS247 Roadcare subscription.",
-  },
-  {
-    q: "Is a Dedicated Account Manager included?",
-    a: "No. Dedicated Account Manager support is not included in the LOTS247 Roadcare plan.",
-  },
-  {
-    q: "Can I access additional services?",
-    a: "Yes. On-site legal assistance, RTO services, add-on services, and value-added services are available on a pay-per-use basis.",
+    q: "Does LOTS247 Roadcare include dashboard access and WhatsApp updates?",
+    a: "Yes. You can track your vehicle, incidents and service requests on the subscriber dashboard, and receive incident updates on WhatsApp.",
   },
   {
     q: "Who should subscribe to LOTS247 Roadcare?",
-    a: "LOTS247 Roadcare is ideal for private car owners, daily commuters, families, and frequent travellers who want access to legal assistance and challan resolution support for their vehicle.",
+    a: "Private car and two-wheeler owners, including daily commuters, families and frequent travellers, who want legal assistance and challan support.",
   },
 ];
 
