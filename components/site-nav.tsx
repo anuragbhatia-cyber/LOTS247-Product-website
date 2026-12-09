@@ -57,7 +57,7 @@ const solutionsGroups: { title: string; items: NavItem[] }[] = [
         label: "Road Sahayak",
         desc: "Annual legal assistance plans for cab, taxi and truck owners.",
         plans: [
-          { href: sahayakPlans, label: "Road Sahayak Driver" },
+          { href: sahayakPlans, label: "Road Sahayak" },
           { href: sahayakPlans, label: "Road Sahayak Pro" },
         ],
       },
