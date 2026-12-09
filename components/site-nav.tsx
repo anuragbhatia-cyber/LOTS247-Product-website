@@ -47,7 +47,7 @@ const solutionsGroups: { title: string; items: NavItem[] }[] = [
     title: "For Commercial Vehicles",
     items: [
       {
-        href: "https://lots247.in/",
+        href: "https://lots247.in/sarathi/",
         label: "Sarathi",
         desc: "On-call and on-site legal and challan support for commercial vehicles.",
         external: true,
