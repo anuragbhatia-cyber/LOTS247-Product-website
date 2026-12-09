@@ -5,9 +5,9 @@ import { Faq } from "@/components/sections/faq";
 import { HowItWorks } from "@/components/sections/how-it-works";
 
 export const metadata: Metadata = {
-  title: "Sahayak — Legal Assistance for Commercial Vehicles | LOTS247",
+  title: "Road Sahayak — Legal Assistance for Commercial Vehicles | LOTS247",
   description:
-    "LOTS247 Sahayak is an annual legal assistance plan for commercial vehicle owners — 24×7 on-call legal support, on-the-spot lawyer visits, challan resolution, court and Lok Adalat help, and PUC, insurance and permit reminders. Plans from ₹1,998 a year.",
+    "LOTS247 Road Sahayak is an annual legal assistance plan for commercial vehicle owners — 24×7 on-call legal support, on-the-spot lawyer visits, challan resolution, court and Lok Adalat help, and PUC, insurance and permit reminders. Plans from ₹1,998 a year.",
 };
 
 const iconPaths: Record<string, string> = {
@@ -103,14 +103,14 @@ const features = [
 
 const plans = [
   {
-    name: "Sahayak Driver",
+    name: "Road Sahayak Driver",
     tag: "For city & regional routes",
     price: "₹1,998",
     desc: "For cab, taxi and small commercial vehicle operators who want a lawyer on call and challans handled.",
     popular: false,
   },
   {
-    name: "Sahayak Pro",
+    name: "Road Sahayak Pro",
     tag: "For intercity & interstate routes",
     price: "₹4,998",
     desc: "For owner-drivers on intercity routes who need interstate support and priority release.",
@@ -199,7 +199,7 @@ const reasons = [
   },
   {
     title: "Support Beyond City Limits",
-    desc: "Sahayak Pro adds an interstate desk and national permit help for long-haul routes.",
+    desc: "Road Sahayak Pro adds an interstate desk and national permit help for long-haul routes.",
     icon: "route",
   },
   {
@@ -211,28 +211,28 @@ const reasons = [
 
 const faqs = [
   {
-    q: "What is LOTS247 Sahayak?",
-    a: "LOTS247 Sahayak is an annual legal assistance membership for commercial vehicle owners and drivers. It brings together 24×7 on-call legal support, on-the-spot lawyer visits, challan resolution, compliance notifications and RTO and permit assistance. It is available in two plans: Sahayak Driver and Sahayak Pro.",
+    q: "What is LOTS247 Road Sahayak?",
+    a: "LOTS247 Road Sahayak is an annual legal assistance membership for commercial vehicle owners and drivers. It brings together 24×7 on-call legal support, on-the-spot lawyer visits, challan resolution, compliance notifications and RTO and permit assistance. It is available in two plans: Road Sahayak Driver and Road Sahayak Pro.",
   },
   {
-    q: "What is the price of LOTS247 Sahayak?",
-    a: "Sahayak Driver is ₹1,998 per vehicle per year. Sahayak Pro is ₹4,998 per vehicle per year.",
+    q: "What is the price of LOTS247 Road Sahayak?",
+    a: "Road Sahayak Driver is ₹1,998 per vehicle per year. Road Sahayak Pro is ₹4,998 per vehicle per year.",
   },
   {
-    q: "What is the difference between Sahayak Driver and Sahayak Pro?",
-    a: "Sahayak Driver is for cab, taxi and small commercial vehicle operators on city and regional routes. Sahayak Pro is for owner-drivers on intercity and interstate routes. Pro adds an interstate desk, highway priority, vehicle and goods release priority, national permit assistance, and more visits and challan resolutions.",
+    q: "What is the difference between Road Sahayak Driver and Road Sahayak Pro?",
+    a: "Road Sahayak Driver is for cab, taxi and small commercial vehicle operators on city and regional routes. Road Sahayak Pro is for owner-drivers on intercity and interstate routes. Pro adds an interstate desk, highway priority, vehicle and goods release priority, national permit assistance, and more visits and challan resolutions.",
   },
   {
     q: "Is legal assistance available 24×7?",
-    a: "Yes. Both plans include unlimited on-call support, 24×7. Sahayak Pro also includes an interstate desk.",
+    a: "Yes. Both plans include unlimited on-call support, 24×7. Road Sahayak Pro also includes an interstate desk.",
   },
   {
     q: "How many on-the-spot lawyer visits are included?",
-    a: "Sahayak Driver includes 1 visit a year. Sahayak Pro includes 2 visits a year.",
+    a: "Road Sahayak Driver includes 1 visit a year. Road Sahayak Pro includes 2 visits a year.",
   },
   {
     q: "How many challan resolutions are included?",
-    a: "Sahayak Driver includes 2 online and 1 court or Lok Adalat challan a year. Sahayak Pro includes 5 online and 2 court or Lok Adalat challans a year.",
+    a: "Road Sahayak Driver includes 2 online and 1 court or Lok Adalat challan a year. Road Sahayak Pro includes 5 online and 2 court or Lok Adalat challans a year.",
   },
   {
     q: "Do I have to pay the challan amount separately?",
@@ -240,15 +240,15 @@ const faqs = [
   },
   {
     q: "What are highway priority and release priority?",
-    a: "They are Sahayak Pro benefits that give priority support on highways and priority assistance for the release of your vehicle and goods.",
+    a: "They are Road Sahayak Pro benefits that give priority support on highways and priority assistance for the release of your vehicle and goods.",
   },
   {
     q: "Are PUC and insurance notifications included?",
     a: "Yes. Both plans include PUC and insurance renewal notifications.",
   },
   {
-    q: "Does Sahayak provide RTO and permit assistance?",
-    a: "Yes. Both plans include permit, fitness and PUC assistance. Sahayak Pro also includes national permit assistance.",
+    q: "Does Road Sahayak provide RTO and permit assistance?",
+    a: "Yes. Both plans include permit, fitness and PUC assistance. Road Sahayak Pro also includes national permit assistance.",
   },
   {
     q: "Is there a waiting period?",
@@ -259,8 +259,8 @@ const faqs = [
     a: "The membership is valid for one year from activation. Unused services do not carry forward.",
   },
   {
-    q: "Is LOTS247 Sahayak an insurance policy?",
-    a: "No. Sahayak is a legal assistance membership, not an insurance policy.",
+    q: "Is LOTS247 Road Sahayak an insurance policy?",
+    a: "No. Road Sahayak is a legal assistance membership, not an insurance policy.",
   },
 ];
 
@@ -416,7 +416,7 @@ export default function SahayakPage() {
               </span>
             </div>
             <h1 className="mt-6 text-4xl font-extrabold tracking-[-0.02em] text-ink-900 md:text-5xl lg:whitespace-nowrap lg:text-[56px]">
-              LOTS247 <span className="text-accent">Sahayak</span>
+              LOTS247 <span className="text-accent">Road Sahayak</span>
             </h1>
             <p className="mt-6 max-w-[540px] text-[16px] leading-relaxed text-ink-900">
               <span className="font-bold">Legal protection for every kilometre you drive.</span>{" "}
@@ -426,7 +426,7 @@ export default function SahayakPage() {
             <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
               <BookDemoButton
                 variant="register"
-                product="Sahayak"
+                product="Road Sahayak"
                 plans={planOptions}
                 className="btn-primary min-w-[240px] rounded-full px-12 shadow-[0_8px_20px_-6px_rgba(44,183,125,0.55)]"
               >
@@ -495,7 +495,7 @@ export default function SahayakPage() {
                 <br className="hidden md:block" /> Your legal support shouldn&apos;t either.
               </h2>
               <p className="mt-5 text-[15px] font-semibold text-white">
-                With LOTS247 Sahayak, you get:
+                With LOTS247 Road Sahayak, you get:
               </p>
               <ul className="mt-3 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
                 {bannerPoints.map((p) => (
@@ -513,7 +513,7 @@ export default function SahayakPage() {
                   href="#features"
                   className="btn-primary inline-flex items-center gap-2 rounded-full px-7"
                 >
-                  Explore Sahayak Benefits
+                  Explore Road Sahayak Benefits
                   <Arrow />
                 </a>
               </div>
@@ -534,7 +534,7 @@ export default function SahayakPage() {
       <HowItWorks
         ctaLabel="Register Now"
         ctaVariant="register"
-        product="Sahayak"
+        product="Road Sahayak"
         plans={planOptions}
       />
 
@@ -565,7 +565,7 @@ export default function SahayakPage() {
       <section id="plans" className="scroll-mt-24 bg-[#EDF1F7] py-20 md:py-24">
         <div className="container-x">
           <Heading
-            title="Choose your Sahayak plan"
+            title="Choose your Road Sahayak plan"
             sub="Annual legal assistance for the vehicle that earns your living — one network of 80,000 lawyers across 98% of PIN codes."
           />
 
@@ -666,7 +666,7 @@ export default function SahayakPage() {
       {/* Why choose */}
       <section className="bg-[#0F172A] py-20 md:py-24">
         <div className="container-x">
-          <Heading title="Why commercial vehicle owners choose LOTS247 Sahayak" dark />
+          <Heading title="Why commercial vehicle owners choose LOTS247 Road Sahayak" dark />
           <div className="mx-auto mt-12 grid max-w-6xl gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {reasons.map((r, i) => (
               <div
