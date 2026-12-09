@@ -3,12 +3,14 @@ export type Capability = {
   title: string;
   desc: string;
   image: { src: string; width: number; height: number; alt: string };
+  // Shown in the dashboard gallery only, not as a tab.
+  galleryOnly?: boolean;
 };
 
 export const capabilities: Capability[] = [
   {
-    slug: "driver-insurance",
-    title: "Driver insurance",
+    slug: "home",
+    title: "Home",
     desc: "Protect drivers with comprehensive insurance coverage for accidents, injuries, and roadside incidents, backed by fast claims and 24×7 support.",
     image: {
       src: "/capability-driver-insurance.png",
@@ -16,6 +18,7 @@ export const capabilities: Capability[] = [
       height: 1624,
       alt: "LOTS247 dashboard home with fleet compliance score, alerts, and an Activate Driver Insurance card",
     },
+    galleryOnly: true,
   },
   {
     slug: "challan",

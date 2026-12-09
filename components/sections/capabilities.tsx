@@ -3,7 +3,9 @@
 import Image from "next/image";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { BookDemoButton } from "@/components/book-demo-button";
-import { capabilities } from "@/components/sections/capabilities-data";
+import { capabilities as allCapabilities } from "@/components/sections/capabilities-data";
+
+const capabilities = allCapabilities.filter((c) => !c.galleryOnly);
 
 export { capabilities };
 

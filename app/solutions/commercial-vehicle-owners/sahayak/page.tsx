@@ -103,7 +103,7 @@ const features = [
 
 const plans = [
   {
-    name: "Road Sahayak Driver",
+    name: "Road Sahayak",
     tag: "For city & regional routes",
     price: "₹1,998",
     desc: "For cab, taxi and small commercial vehicle operators who want a lawyer on call and challans handled.",
@@ -212,15 +212,15 @@ const reasons = [
 const faqs = [
   {
     q: "What is LOTS247 Road Sahayak?",
-    a: "LOTS247 Road Sahayak is an annual legal assistance membership for commercial vehicle owners and drivers. It brings together 24×7 on-call legal support, on-the-spot lawyer visits, challan resolution, compliance notifications and RTO and permit assistance. It is available in two plans: Road Sahayak Driver and Road Sahayak Pro.",
+    a: "LOTS247 Road Sahayak is an annual legal assistance membership for commercial vehicle owners and drivers. It brings together 24×7 on-call legal support, on-the-spot lawyer visits, challan resolution, compliance notifications and RTO and permit assistance. It is available in two plans: Road Sahayak and Road Sahayak Pro.",
   },
   {
     q: "What is the price of LOTS247 Road Sahayak?",
-    a: "Road Sahayak Driver is ₹1,998 per vehicle per year. Road Sahayak Pro is ₹4,998 per vehicle per year.",
+    a: "Road Sahayak is ₹1,998 per vehicle per year. Road Sahayak Pro is ₹4,998 per vehicle per year.",
   },
   {
-    q: "What is the difference between Road Sahayak Driver and Road Sahayak Pro?",
-    a: "Road Sahayak Driver is for cab, taxi and small commercial vehicle operators on city and regional routes. Road Sahayak Pro is for owner-drivers on intercity and interstate routes. Pro adds an interstate desk, highway priority, vehicle and goods release priority, national permit assistance, and more visits and challan resolutions.",
+    q: "What is the difference between Road Sahayak and Road Sahayak Pro?",
+    a: "Road Sahayak is for cab, taxi and small commercial vehicle operators on city and regional routes. Road Sahayak Pro is for owner-drivers on intercity and interstate routes. Pro adds an interstate desk, highway priority, vehicle and goods release priority, national permit assistance, and more visits and challan resolutions.",
   },
   {
     q: "Is legal assistance available 24×7?",
@@ -228,11 +228,11 @@ const faqs = [
   },
   {
     q: "How many on-the-spot lawyer visits are included?",
-    a: "Road Sahayak Driver includes 1 visit a year. Road Sahayak Pro includes 2 visits a year.",
+    a: "Road Sahayak includes 1 visit a year. Road Sahayak Pro includes 2 visits a year.",
   },
   {
     q: "How many challan resolutions are included?",
-    a: "Road Sahayak Driver includes 2 online and 1 court or Lok Adalat challan a year. Road Sahayak Pro includes 5 online and 2 court or Lok Adalat challans a year.",
+    a: "Road Sahayak includes 2 online and 1 court or Lok Adalat challan a year. Road Sahayak Pro includes 5 online and 2 court or Lok Adalat challans a year.",
   },
   {
     q: "Do I have to pay the challan amount separately?",
