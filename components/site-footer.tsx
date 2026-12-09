@@ -54,7 +54,7 @@ const cols: { title: string; links?: FooterLink[]; groups?: { title: string; lin
         title: "For Commercial Vehicles",
         links: [
           { l: "Sarathi", h: "https://lots247.in/" },
-          { l: "Sahayak", h: "/solutions/commercial-vehicle-owners/sahayak" },
+          { l: "Road Sahayak", h: "/solutions/commercial-vehicle-owners/sahayak" },
         ],
       },
       {

@@ -54,11 +54,11 @@ const solutionsGroups: { title: string; items: NavItem[] }[] = [
       },
       {
         href: "/solutions/commercial-vehicle-owners/sahayak",
-        label: "Sahayak",
+        label: "Road Sahayak",
         desc: "Annual legal assistance plans for cab, taxi and truck owners.",
         plans: [
-          { href: sahayakPlans, label: "Sahayak Driver" },
-          { href: sahayakPlans, label: "Sahayak Pro" },
+          { href: sahayakPlans, label: "Road Sahayak Driver" },
+          { href: sahayakPlans, label: "Road Sahayak Pro" },
         ],
       },
     ],
