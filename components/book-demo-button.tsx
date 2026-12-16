@@ -333,6 +333,52 @@ function DemoFields() {
   );
 }
 
+// Until the payment gateway is wired up, this plan shows the cancelled-payment screen.
+const CANCELLED_PAYMENT_PLAN = "Roadcare Plus";
+
+type Payment = { plan: string; term: string; price: string };
+
+function PaymentCancelled({
+  payment,
+  titleId,
+  onPayAgain,
+}: {
+  payment: Payment;
+  titleId: string;
+  onPayAgain: () => void;
+}) {
+  return (
+    <div className="py-4 text-center">
+      <div className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-red-50 text-red-500">
+        <svg viewBox="0 0 20 20" fill="none" className="h-9 w-9" aria-hidden="true">
+          <path
+            d="M5 5l10 10M15 5L5 15"
+            stroke="currentColor"
+            strokeWidth="2.5"
+            strokeLinecap="round"
+          />
+        </svg>
+      </div>
+      <h3 id={titleId} className="mt-5 text-xl font-bold text-ink-900">
+        Payment not completed
+      </h3>
+      <p className="mt-2 text-[14px] text-ink-700">
+        Your payment for LOTS247 {payment.plan} was cancelled, so your subscription
+        isn&apos;t active yet. You can try the payment again below.
+      </p>
+      <div className="mt-5 flex items-center justify-between rounded-lg bg-ink-100 px-4 py-2.5 text-left">
+        <span className="text-[13px] font-medium text-ink-700">
+          {payment.plan} · {payment.term}
+        </span>
+        <span className="text-[18px] font-bold text-ink-900">{payment.price}</span>
+      </div>
+      <button type="button" onClick={onPayAgain} className="btn-primary mt-6 w-full">
+        Pay again
+      </button>
+    </div>
+  );
+}
+
 const OTP_LENGTH = 4;
 const RESEND_SECONDS = 30;
 
@@ -474,6 +520,8 @@ export function BookDemoButton({
   const [open, setOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [otpMobile, setOtpMobile] = useState<string | null>(null);
+  const [payment, setPayment] = useState<Payment | null>(null);
+  const [paymentCancelled, setPaymentCancelled] = useState(false);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -505,6 +553,8 @@ export function BookDemoButton({
         onClick={() => {
           setSubmitted(false);
           setOtpMobile(null);
+          setPayment(null);
+          setPaymentCancelled(false);
           setOpen(true);
         }}
         className={className}
@@ -547,7 +597,17 @@ export function BookDemoButton({
               </svg>
             </button>
 
-            {submitted ? (
+            {paymentCancelled && payment ? (
+              <PaymentCancelled
+                payment={payment}
+                titleId={titleId}
+                onPayAgain={() => {
+                  // TODO: reopen the payment gateway checkout once it is available.
+                  setPaymentCancelled(false);
+                  setSubmitted(true);
+                }}
+              />
+            ) : submitted ? (
               <div className="py-4 text-center">
                 <div className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-accent/15 text-accent">
                   <svg
@@ -603,7 +663,14 @@ export function BookDemoButton({
                   <OtpStep
                     mobile={otpMobile}
                     titleId={titleId}
-                    onVerified={() => setSubmitted(true)}
+                    onVerified={() => {
+                      // TODO: start the payment gateway checkout here.
+                      if (payment?.plan === CANCELLED_PAYMENT_PLAN) {
+                        setPaymentCancelled(true);
+                      } else {
+                        setSubmitted(true);
+                      }
+                    }}
                     onChangeNumber={() => setOtpMobile(null)}
                   />
                 )}
@@ -627,8 +694,15 @@ export function BookDemoButton({
                       e.preventDefault();
                       if (isRegister) {
                         // TODO: send the OTP via the backend once it is available.
-                        const mobile = new FormData(e.currentTarget).get("mobile");
-                        setOtpMobile(String(mobile ?? ""));
+                        const data = new FormData(e.currentTarget);
+                        const plan = plans?.find((p) => p.name === data.get("plan"));
+                        const selected = plan?.prices.find((p) => p.term === data.get("term"));
+                        setPayment(
+                          plan && selected
+                            ? { plan: plan.name, term: selected.term, price: selected.price }
+                            : null
+                        );
+                        setOtpMobile(String(data.get("mobile") ?? ""));
                       } else {
                         setSubmitted(true);
                       }
