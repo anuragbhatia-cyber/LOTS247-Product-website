@@ -58,7 +58,7 @@ const cols: { title: string; links?: FooterLink[]; groups?: { title: string; lin
         ],
       },
       {
-        title: "For Large Enterprise",
+        title: "For Large Enterprises",
         links: [
           { l: "BSafe", h: "/solutions/enterprise/bsafe" },
           { l: "VCare", h: "/solutions/enterprise/vcare" },

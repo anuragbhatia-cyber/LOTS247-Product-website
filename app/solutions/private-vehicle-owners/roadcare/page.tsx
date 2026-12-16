@@ -476,7 +476,7 @@ export default function CarePage() {
       <section className="pt-16 pb-4 md:pt-20">
         <div className="container-x">
           <h2 className="h2 text-center text-ink-900">
-            LOTS247 ka trusted legal support network
+            Legal operations at national scale
           </h2>
           <div className="mx-auto mt-12 grid max-w-5xl grid-cols-2 gap-y-10 sm:grid-cols-3">
             {networkStats.map((stat, i) => (

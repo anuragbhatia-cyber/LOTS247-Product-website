@@ -64,7 +64,7 @@ const solutionsGroups: { title: string; items: NavItem[] }[] = [
     ],
   },
   {
-    title: "For Large Enterprise",
+    title: "For Large Enterprises",
     items: [
       {
         href: "/solutions/enterprise/bsafe",
