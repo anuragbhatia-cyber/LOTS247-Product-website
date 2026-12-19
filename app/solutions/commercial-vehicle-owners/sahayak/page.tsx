@@ -404,17 +404,14 @@ export default function SahayakPage() {
 
         <div className="container-x relative lg:w-full">
           <div className="max-w-xl">
-            <div className="inline-flex items-center gap-3">
-              <span className="grid h-12 w-12 place-items-center rounded-xl bg-[#0F172A] text-accent md:h-14 md:w-14">
-                <Icon name="scale" className="h-6 w-6 md:h-7 md:w-7" />
-              </span>
-              <span className="text-[15px] font-bold leading-tight text-ink-900">
-                LOTS247
-                <span className="block text-[14px] font-semibold text-ink-700">
-                  Commercial Vehicle Legal Assistance
-                </span>
-              </span>
-            </div>
+            <Image
+              src="/logo-road-sahayak.png"
+              alt="LOTS247 Road Sahayak"
+              width={1400}
+              height={418}
+              className="-ml-1.5 h-14 w-auto object-contain md:h-16"
+              priority
+            />
             <h1 className="mt-6 text-4xl font-extrabold tracking-[-0.02em] text-ink-900 md:text-5xl lg:whitespace-nowrap lg:text-[56px]">
               LOTS247 <span className="text-accent">Road Sahayak</span>
             </h1>
