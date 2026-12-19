@@ -5,6 +5,7 @@ import { Capabilities } from "@/components/sections/capabilities";
 import { HowItWorks } from "@/components/sections/how-it-works";
 import { Solutions } from "@/components/sections/solutions";
 import { Why } from "@/components/sections/why";
+import { Milestone } from "@/components/sections/milestone";
 import { ApisSection } from "@/components/sections/apis";
 import { Metrics } from "@/components/sections/metrics";
 import { Stories } from "@/components/sections/stories";
@@ -24,6 +25,7 @@ export default function Home() {
       <Capabilities />
       <HowItWorks />
       <Solutions />
+      <Milestone />
       <Why />
       <ApisSection />
       <Metrics />
